@@ -25,7 +25,7 @@ Struktury WHOIS a~RDAP s~indikátory kompromitace jsou pak popsány ve své vlas
 \label{sec:teorie-url}
 
 Všechny techniky popsané v~této kapitole pracují s~adresou webové stránky.
-Předtím než se vysvětlí samotné techniky, je třeba popsat, z~jakých částí se adresa skládá, kterou její část si může útočník utvořit podle sebe a~kterou část si může pouze zvolit.
+Předtím než se vysvětlí samotné techniky, je třeba popsat, z~jakých částí se adresa skládá, kterou část si může útočník utvořit podle sebe a~kterou část si může pouze zvolit z předurčených možností.
 Tato sekce proto nejprve popisuje strukturu URL adresy a~vymezuje, kdy práce používá pojem URL adresa a~kdy doménové jméno.
 Poté se věnuje stavbě doménového jména, systému DNS a~internacionalizovaným doménovým jménům.
 
@@ -56,7 +56,7 @@ fragment & \texttt{form} & část dokumentu, serveru se neposílá \\
 \end{table}
 
 Z~hlediska této diplomové práce je podstatné, že útočníkovi stačí zaregistrovat jen jednu část, a tou je doménové jméno v části hostitele, přesněji pak jeho registrovatelná část~(podsekce~\ref{subsec:teorie-psl}).
-Ostatní části, tedy subdoménu, cestu, dotaz i uživatelské jméno, si určí podle sebe bez omezení.
+Ostatní části, tedy subdoménu, cestu, dotaz i uživatelské údaje, si určí podle sebe bez omezení.
 Útočníkovi tedy nic nebrání, aby do cesty nebo dotazu vložil název značky (\texttt{https://priklad.top/seznam/login}), a~uživatel, který adresu jen spěšně přečte, si toho nemusí všimnout.
 Část hostitele navíc nemusí obsahovat doménové jméno vůbec, ale přímo IP adresu serveru.
 Podle Szurdiho~\cite{szurdi2020typosquatting} je však IP adresa v~URL v~legitimních e-mailech velmi vzácná, a~proto sama o~sobě vzbuzuje podezření.
@@ -66,42 +66,43 @@ Na tento typ podvodu upozorňuje přímo RFC~3986 v~části věnované sémantic
 \subsection{Vymezení pojmů URL adresa a doménové jméno}
 \label{subsec:teorie-url-vs-domena}
 
-Pojmy URL adresa a~doménové jméno se v~běžné řeči často zaměňují, v~této práci však mají odlišný význam.
-URL adresa je celý řetězec, který uživatel píše, čte nebo na který klikne.
-Doménové jméno je pouze jeho část, která identifikuje hostitele.
-Záměna koncovky (\texttt{seznam.cz} $\rightarrow$ \texttt{seznam.com}) je proto změnou doménového jména, protože doména nejvyššího řádu (TLD) je jeho součástí, jak popisuje podsekce~\ref{subsec:teorie-dns}.
+Pojmy URL adresa a~doménové jméno se často zaměňují, v~této práci však mají odlišné významy.
+URL adresa tvoří celý řetězec, který uživatel píše, čte nebo na který klikne.
+Doménové jméno je pouze část URL adresy, která slouží k identifikaci hostitele.
+Záměna koncovky (\texttt{seznam.cz} $\rightarrow$ \texttt{seznam.com}) je pak záměnou doménového jména, protože doména nejvyššího řádu (TLD) je jeho součástí, jak popisuje podsekce~\ref{subsec:teorie-dns}.
 
-Pojem doménové jméno práce používá všude tam, kde jde o~to, co se registruje a~porovnává.
+Pojem doménové jméno práce používá tam, kde se popisuje, co se registruje a porovnává.
 Patří sem typosquatting a~další formy squattingu, míry podobnosti, údaje WHOIS a~RDAP i~registrátoři.
-Squatting je ze své podstaty registrace domény, cestu v~URL adrese si nikdo neregistruje.
-Pojem URL adresa práce používá tam, kde jde o~to, s~čím pracuje uživatel, a~o~vstup navržené komponenty, která podle zadání analyzuje celou adresu.
+Squatting je ze své podstaty registrací domény, cesta v~URL adrese se neregistruje.
+Pojem URL adresa práce používá tam, kde se popisuje, s~čím pracují uživatelé, a~vstup navržené detekční komponenty, která analyzuje celou adresu.
 
 Obě úrovně mají při detekci svůj význam.
-Do adresního řádku uživatel obvykle napíše jen doménové jméno a~schéma doplní prohlížeč, a~právě zde vznikají překlepy, jejichž důsledky měřili Khan et~al.~\cite{khan2015everysecond}.
-Při phishingu přes SMS nebo e-mail však uživatel adresu nepíše, ale dostane ji celou.
-Útočník pak může klamavý prvek umístit i~mimo doménové jméno.
+Do adresního řádku uživatel obvykle napíše pouze doménové jméno a~schéma URL adresy doplní prohlížeč.
+Právě při psaní doménového jména vznikají překlepy, jejichž důsledky měřili Khan et~al.~\cite{khan2015everysecond}.
+Při phishingu pomocí SMS nebo e-mailu uživatel adresu nepíše, ale dostane ji celou. Útočník pak klamavý prvek může umístit mimo registrovatelné doménové jméno, do ostatních částí URL adresy.
 Moura et~al.~\cite{moura2024cctld} zjistili, že jen 36 z~234 nově registrovaných phishingových domén mělo podvodnou stránku přímo na úvodní stránce, ostatní ji skrývaly v~cestě nebo v~subdoméně.
-Komponenta, která by posuzovala jen doménové jméno, by tyto případy přehlédla, a~proto analyzuje celou URL adresu.
+Detekční komponenta, která by posuzovala pouze doménové jméno, by tyto případy přehlédla, a~proto analyzuje celou URL adresu.
 
 \subsection{Doménové jméno a systém DNS}
 \label{subsec:teorie-dns}
 
 Doménová jména tvoří hierarchický jmenný prostor systému DNS (Domain Name System), který definují RFC~1034 a~RFC~1035~\cite{rfc1034,rfc1035}.
-Doménové jméno se skládá z~návěští (labelů) oddělených tečkou, která se čtou zprava doleva od nejobecnějšího po nejkonkrétnější.
+Doménové jméno se skládá z~labelů oddělených tečkou, která se čtou zprava doleva od nejobecnějšího po nejspecifičtější.
 Ve jméně \texttt{email.seznam.cz} je \texttt{cz} doména nejvyššího řádu (TLD, Top-Level Domain), \texttt{seznam} doména druhého řádu a~\texttt{email} subdoména.
-Úplné jméno včetně všech návěští se označuje jako FQDN (Fully Qualified Domain Name).
-Jedno návěští může mít nejvýše 63 znaků a~celé jméno nejvýše 255 oktetů~\cite{rfc1035}.
-Povolena jsou písmena anglické abecedy, číslice a~pomlčka a~velikost písmen se nerozlišuje, takže \texttt{Seznam.cz} a~\texttt{seznam.cz} jsou totéž jméno.
+Úplné jméno včetně všech labelů se označuje jako FQDN (Fully Qualified Domain Name).
+Jeden label může mít nejvýše 63 znaků a~celé jméno nejvýše 255 oktetů~\cite{rfc1035}.
+Povolena byly původně pouze písmena anglické abecedy, číslice a~pomlčka a~velikost písmen se nerozlišuje, takže \texttt{Seznam.cz} a~\texttt{seznam.cz} jsou totéž jméno.
+K dnešnímu dni byly tyto možnosti rozšířeny standardem IDNA o další abecedy.~\ref{subsec:teorie-idn}
 
-Úkolem DNS je přeložit doménové jméno na údaje, které počítač potřebuje ke spojení se serverem.
+Primárním úkolem DNS je přeložit doménové jméno na údaje potřebné pro propojení klienta se serverem.
 Klient se zeptá rekurzivního resolveru, který postupně kontaktuje kořenové servery, servery příslušné TLD a~nakonec autoritativní server domény~\cite{liska2016dns}.
-Odpověď tvoří záznamy různých typů, z~nichž jsou pro tuto práci nejdůležitější záznamy A~a~AAAA (IPv4 a~IPv6 adresa), NS (jmenné servery domény), MX (poštovní servery) a~CNAME (alias na jiné jméno).
+Odpověď tvoří záznamy různých typů, z~nichž jsou pro tuto práci nejdůležitější záznamy A~a~AAAA (IPv4 a~IPv6 adresa) a NS (jmenné servery domény).
 Existence těchto záznamů rozlišuje doménu, která je jen zaregistrovaná, od domény, která se skutečně používá.
 Chiba et~al.~\cite{chiba2025domainlynx} například do analýzy zařadili pouze jména, která měla záznam NS a~zároveň A~nebo AAAA.
 
 Domény nejvyššího řádu se dělí na generické (gTLD, např. \texttt{.com}, \texttt{.org}, \texttt{.net}) a~národní (ccTLD, např. \texttt{.cz}, \texttt{.sk}), které odpovídají kódům zemí.
 Od roku 2013 přibývají tzv.~nové generické domény (ngTLD, např. \texttt{.app}, \texttt{.top}, \texttt{.xyz}), kterých bylo ke konci listopadu 2023 delegováno 1\,241~\cite{benjamin2024shielding}.
-Celkem dnes existuje přes 1\,400 TLD~\cite{agarwal2025newly}.
+Celkem dnes existuje přes 1\,440 TLD~\cite{agarwal2025newly}.
 Agarwal a~Vasek~\cite{agarwal2025newly} zjistili, že nově registrované phishingové domény se objevily ve 190 z~nich, nejčastěji pod \texttt{.com} (55,2\,\%), což zhruba odpovídá podílu \texttt{.com} na webu celkově (46\,\%).
 Národní domény mají pro útočníka zvláštní hodnotu, protože jim místní uživatelé důvěřují.
 Moura et~al.~\cite{moura2024cctld} ukazují, že místní banky a~firmy útočníci napodobují právě doménami pod národní TLD.
@@ -114,8 +115,8 @@ Ne každou část doménového jména si lze zaregistrovat.
 U~jména \texttt{email.seznam.cz} se registruje \texttt{seznam.cz} a~subdoménu \texttt{email} si držitel vytváří sám ve své zóně.
 U~některých TLD se však registruje až na třetí úrovni: ve jméně \texttt{product.domain.co.uk} je registrovatelnou doménou \texttt{domain.co.uk}, protože \texttt{co.uk} slouží jako veřejná přípona.
 Které přípony jsou veřejné, nelze z~doménového jména poznat. Určuje to až seznam Public Suffix List~\cite{psl}, který udržuje komunita kolem prohlížeče Mozilla Firefox.
-Benjamin et~al.~\cite{benjamin2024shielding} pro návěští těsně před veřejnou příponou používají pojem effective second-level label (e2LL), tedy \texttt{seznam} u~\texttt{seznam.cz} a~\texttt{domain} u~\texttt{product.domain.co.uk}.
-Právě toto návěští nese název značky a~útočník ho napodobuje.
+Benjamin et~al.~\cite{benjamin2024shielding} pro label těsně před veřejnou příponou používají pojem effective second-level label (e2LL), tedy \texttt{seznam} u~\texttt{seznam.cz} a~\texttt{domain} u~\texttt{product.domain.co.uk}.
+Právě tento label nese název značky a~útočník ho napodobuje.
 Chiba et~al.~\cite{chiba2025domainlynx} proto každé jméno před analýzou rozdělují na tři části: subdoménu, doménu a~příponu (\texttt{www.example.co.jp} $\rightarrow$ \texttt{www}, \texttt{example}, \texttt{co.jp}).
 
 Rozdělení podle veřejné přípony je důležité ze dvou důvodů.
