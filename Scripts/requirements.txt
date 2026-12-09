@@ -1,0 +1,8 @@
+psycopg[binary]
+requests
+tldextract
+# playwright  # volitelné: headless profil ve fetch (pak `playwright install chromium`)
+websockets
+pyahocorasick
+rapidfuzz
+wordfreq

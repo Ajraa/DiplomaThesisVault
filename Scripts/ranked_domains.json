@@ -1,0 +1,6002 @@
+[
+	{
+		"position": 1,
+		"domain": "youtube.com",
+		"count": 1052336,
+		"etv": 11133146.241890943
+	},
+	{
+		"position": 2,
+		"domain": "facebook.com",
+		"count": 983643,
+		"etv": 21267099.164342105
+	},
+	{
+		"position": 3,
+		"domain": "wikipedia.org",
+		"count": 804274,
+		"etv": 55081407.91456937
+	},
+	{
+		"position": 4,
+		"domain": "instagram.com",
+		"count": 636118,
+		"etv": 10022212.01798871
+	},
+	{
+		"position": 5,
+		"domain": "seznam.cz",
+		"count": 509507,
+		"etv": 23727331.80203869
+	},
+	{
+		"position": 6,
+		"domain": "heureka.cz",
+		"count": 445091,
+		"etv": 8411342.386355948
+	},
+	{
+		"position": 7,
+		"domain": "reddit.com",
+		"count": 364702,
+		"etv": 3170483.8308489416
+	},
+	{
+		"position": 8,
+		"domain": "firmy.cz",
+		"count": 332432,
+		"etv": 7918211.217299107
+	},
+	{
+		"position": 9,
+		"domain": "zbozi.cz",
+		"count": 308825,
+		"etv": 1956422.044558091
+	},
+	{
+		"position": 10,
+		"domain": "mapy.com",
+		"count": 300967,
+		"etv": 4880913.897801703
+	},
+	{
+		"position": 11,
+		"domain": "idnes.cz",
+		"count": 284380,
+		"etv": 7397150.259139778
+	},
+	{
+		"position": 12,
+		"domain": "kurzy.cz",
+		"count": 206223,
+		"etv": 4590769.774569154
+	},
+	{
+		"position": 13,
+		"domain": "alza.cz",
+		"count": 202512,
+		"etv": 3697018.537781216
+	},
+	{
+		"position": 14,
+		"domain": "allegro.cz",
+		"count": 192761,
+		"etv": 439171.6345542632
+	},
+	{
+		"position": 15,
+		"domain": "ceskatelevize.cz",
+		"count": 185598,
+		"etv": 3778709.1764357947
+	},
+	{
+		"position": 16,
+		"domain": "pinterest.com",
+		"count": 185072,
+		"etv": 1809243.4898107257
+	},
+	{
+		"position": 17,
+		"domain": "tiktok.com",
+		"count": 172099,
+		"etv": 432105.4036783315
+	},
+	{
+		"position": 18,
+		"domain": "csfd.cz",
+		"count": 163027,
+		"etv": 11143397.584601458
+	},
+	{
+		"position": 19,
+		"domain": "denik.cz",
+		"count": 157582,
+		"etv": 1080831.559335975
+	},
+	{
+		"position": 20,
+		"domain": "google.com",
+		"count": 152308,
+		"etv": 13739282.750102306
+	},
+	{
+		"position": 21,
+		"domain": "bazos.cz",
+		"count": 148223,
+		"etv": 3321443.538805004
+	},
+	{
+		"position": 22,
+		"domain": "zivefirmy.cz",
+		"count": 143553,
+		"etv": 886953.9358758163
+	},
+	{
+		"position": 23,
+		"domain": "iprima.cz",
+		"count": 135956,
+		"etv": 2378964.651742248
+	},
+	{
+		"position": 24,
+		"domain": "fandom.com",
+		"count": 134660,
+		"etv": 1537219.16193177
+	},
+	{
+		"position": 25,
+		"domain": "novinky.cz",
+		"count": 124438,
+		"etv": 1253759.242159931
+	},
+	{
+		"position": 26,
+		"domain": "imdb.com",
+		"count": 118609,
+		"etv": 2256652.0376862455
+	},
+	{
+		"position": 27,
+		"domain": "webnode.cz",
+		"count": 118165,
+		"etv": 443490.9966185279
+	},
+	{
+		"position": 28,
+		"domain": "kudyznudy.cz",
+		"count": 113977,
+		"etv": 2886217.188936541
+	},
+	{
+		"position": 29,
+		"domain": "rozhlas.cz",
+		"count": 103690,
+		"etv": 898051.7580378763
+	},
+	{
+		"position": 30,
+		"domain": "blesk.cz",
+		"count": 101472,
+		"etv": 1442208.9668120015
+	},
+	{
+		"position": 31,
+		"domain": "kinobox.cz",
+		"count": 99504,
+		"etv": 1870379.6557446066
+	},
+	{
+		"position": 32,
+		"domain": "apple.com",
+		"count": 97311,
+		"etv": 2052135.077231709
+	},
+	{
+		"position": 33,
+		"domain": "tripadvisor.com",
+		"count": 96602,
+		"etv": 1189739.6777430736
+	},
+	{
+		"position": 34,
+		"domain": "aktualne.cz",
+		"count": 95033,
+		"etv": 1063113.718960451
+	},
+	{
+		"position": 35,
+		"domain": "drmax.cz",
+		"count": 81441,
+		"etv": 2187594.112027684
+	},
+	{
+		"position": 36,
+		"domain": "aktuality.sk",
+		"count": 80442,
+		"etv": 145121.95858389884
+	},
+	{
+		"position": 37,
+		"domain": "amazon.com",
+		"count": 78411,
+		"etv": 216153.75344306044
+	},
+	{
+		"position": 38,
+		"domain": "x.com",
+		"count": 77711,
+		"etv": 948973.7960734759
+	},
+	{
+		"position": 39,
+		"domain": "emimino.cz",
+		"count": 77117,
+		"etv": 481998.1119336486
+	},
+	{
+		"position": 40,
+		"domain": "toprecepty.cz",
+		"count": 70715,
+		"etv": 2661408.6740172934
+	},
+	{
+		"position": 41,
+		"domain": "sbazar.cz",
+		"count": 70516,
+		"etv": 419574.0588260386
+	},
+	{
+		"position": 42,
+		"domain": "britannica.com",
+		"count": 69978,
+		"etv": 395926.91330807284
+	},
+	{
+		"position": 43,
+		"domain": "nova.cz",
+		"count": 68880,
+		"etv": 991692.3569339626
+	},
+	{
+		"position": 44,
+		"domain": "wiktionary.org",
+		"count": 68578,
+		"etv": 791353.3138326667
+	},
+	{
+		"position": 45,
+		"domain": "shutterstock.com",
+		"count": 68316,
+		"etv": 313960.31481164135
+	},
+	{
+		"position": 46,
+		"domain": "stream.cz",
+		"count": 68238,
+		"etv": 1018459.296029916
+	},
+	{
+		"position": 47,
+		"domain": "zlatestranky.cz",
+		"count": 67555,
+		"etv": 111061.7338339109
+	},
+	{
+		"position": 48,
+		"domain": "spotify.com",
+		"count": 66434,
+		"etv": 995240.572122993
+	},
+	{
+		"position": 49,
+		"domain": "slevomat.cz",
+		"count": 66117,
+		"etv": 1097666.359189421
+	},
+	{
+		"position": 50,
+		"domain": "kaufland.cz",
+		"count": 65280,
+		"etv": 674232.251089558
+	},
+	{
+		"position": 51,
+		"domain": "prozeny.cz",
+		"count": 64712,
+		"etv": 378517.84646834806
+	},
+	{
+		"position": 52,
+		"domain": "fdb.cz",
+		"count": 62713,
+		"etv": 484450.6933541838
+	},
+	{
+		"position": 53,
+		"domain": "seznamzpravy.cz",
+		"count": 62270,
+		"etv": 6440576.326003892
+	},
+	{
+		"position": 54,
+		"domain": "kupi.cz",
+		"count": 62205,
+		"etv": 1669868.4423216973
+	},
+	{
+		"position": 55,
+		"domain": "booking.com",
+		"count": 61926,
+		"etv": 1108117.799582066
+	},
+	{
+		"position": 56,
+		"domain": "muni.cz",
+		"count": 61533,
+		"etv": 658382.7341934908
+	},
+	{
+		"position": 57,
+		"domain": "centrum.cz",
+		"count": 60747,
+		"etv": 1382451.8064126875
+	},
+	{
+		"position": 58,
+		"domain": "linkedin.com",
+		"count": 59202,
+		"etv": 717555.5784203634
+	},
+	{
+		"position": 59,
+		"domain": "irozhlas.cz",
+		"count": 58990,
+		"etv": 826042.6732400153
+	},
+	{
+		"position": 60,
+		"domain": "heureka.sk",
+		"count": 57933,
+		"etv": 25651.804959604517
+	},
+	{
+		"position": 61,
+		"domain": "quora.com",
+		"count": 56454,
+		"etv": 156965.1860197261
+	},
+	{
+		"position": 62,
+		"domain": "pilulka.cz",
+		"count": 56184,
+		"etv": 459940.9492438268
+	},
+	{
+		"position": 63,
+		"domain": "lekarna.cz",
+		"count": 55880,
+		"etv": 1127861.944696525
+	},
+	{
+		"position": 64,
+		"domain": "estranky.cz",
+		"count": 55590,
+		"etv": 153177.54846095853
+	},
+	{
+		"position": 65,
+		"domain": "penize.cz",
+		"count": 55393,
+		"etv": 409450.57725644857
+	},
+	{
+		"position": 66,
+		"domain": "databazeknih.cz",
+		"count": 52881,
+		"etv": 876940.1536701284
+	},
+	{
+		"position": 67,
+		"domain": "knihydobrovsky.cz",
+		"count": 52865,
+		"etv": 539568.0535853431
+	},
+	{
+		"position": 68,
+		"domain": "themoviedb.org",
+		"count": 51122,
+		"etv": 134462.31775542907
+	},
+	{
+		"position": 69,
+		"domain": "datart.cz",
+		"count": 51071,
+		"etv": 1269369.65544945
+	},
+	{
+		"position": 70,
+		"domain": "benu.cz",
+		"count": 49740,
+		"etv": 888821.0491003953
+	},
+	{
+		"position": 71,
+		"domain": "apetitonline.cz",
+		"count": 49390,
+		"etv": 680822.342814887
+	},
+	{
+		"position": 72,
+		"domain": "hornbach.cz",
+		"count": 48530,
+		"etv": 519277.18242348917
+	},
+	{
+		"position": 73,
+		"domain": "zoznam.sk",
+		"count": 47736,
+		"etv": 114247.3192762062
+	},
+	{
+		"position": 74,
+		"domain": "cambridge.org",
+		"count": 47452,
+		"etv": 740358.2168587763
+	},
+	{
+		"position": 75,
+		"domain": "megaknihy.cz",
+		"count": 45837,
+		"etv": 141389.84021314792
+	},
+	{
+		"position": 76,
+		"domain": "filmweb.pl",
+		"count": 45618,
+		"etv": 71916.08744036406
+	},
+	{
+		"position": 77,
+		"domain": "sme.sk",
+		"count": 45458,
+		"etv": 105797.75989229232
+	},
+	{
+		"position": 78,
+		"domain": "glosbe.com",
+		"count": 44706,
+		"etv": 176809.93765152618
+	},
+	{
+		"position": 79,
+		"domain": "netflix.com",
+		"count": 44704,
+		"etv": 995490.4678417388
+	},
+	{
+		"position": 80,
+		"domain": "merriam-webster.com",
+		"count": 44179,
+		"etv": 578005.9386094492
+	},
+	{
+		"position": 81,
+		"domain": "cuni.cz",
+		"count": 44128,
+		"etv": 599737.1466746219
+	},
+	{
+		"position": 82,
+		"domain": "yahoo.com",
+		"count": 43593,
+		"etv": 467997.32113095187
+	},
+	{
+		"position": 83,
+		"domain": "obi.cz",
+		"count": 42831,
+		"etv": 513193.6583360303
+	},
+	{
+		"position": 84,
+		"domain": "rottentomatoes.com",
+		"count": 42194,
+		"etv": 283214.47942375205
+	},
+	{
+		"position": 85,
+		"domain": "bab.la",
+		"count": 41922,
+		"etv": 448563.5021151304
+	},
+	{
+		"position": 86,
+		"domain": "lidovky.cz",
+		"count": 41858,
+		"etv": 140837.12316355854
+	},
+	{
+		"position": 87,
+		"domain": "filmtoro.cz",
+		"count": 41557,
+		"etv": 219397.706358945
+	},
+	{
+		"position": 88,
+		"domain": "justwatch.com",
+		"count": 41125,
+		"etv": 117073.57741935179
+	},
+	{
+		"position": 89,
+		"domain": "akcniceny.cz",
+		"count": 40974,
+		"etv": 625516.2045346387
+	},
+	{
+		"position": 90,
+		"domain": "nzip.cz",
+		"count": 39623,
+		"etv": 576872.1095416918
+	},
+	{
+		"position": 91,
+		"domain": "recepty.cz",
+		"count": 39369,
+		"etv": 164426.86242938414
+	},
+	{
+		"position": 92,
+		"domain": "edb.cz",
+		"count": 39087,
+		"etv": 43076.80996809527
+	},
+	{
+		"position": 93,
+		"domain": "dailymotion.com",
+		"count": 38667,
+		"etv": 52222.23738525249
+	},
+	{
+		"position": 94,
+		"domain": "ireceptar.cz",
+		"count": 38434,
+		"etv": 193998.41665492393
+	},
+	{
+		"position": 95,
+		"domain": "primevideo.com",
+		"count": 38296,
+		"etv": 176149.63670486212
+	},
+	{
+		"position": 96,
+		"domain": "wikiskripta.eu",
+		"count": 38235,
+		"etv": 1266014.195065515
+	},
+	{
+		"position": 97,
+		"domain": "gettyimages.com",
+		"count": 37419,
+		"etv": 183938.78913156502
+	},
+	{
+		"position": 98,
+		"domain": "istockphoto.com",
+		"count": 36522,
+		"etv": 152878.29657453857
+	},
+	{
+		"position": 99,
+		"domain": "osobnosti.cz",
+		"count": 36413,
+		"etv": 261510.9758319799
+	},
+	{
+		"position": 100,
+		"domain": "aukro.cz",
+		"count": 36140,
+		"etv": 91668.66117914952
+	},
+	{
+		"position": 101,
+		"domain": "extra.cz",
+		"count": 36059,
+		"etv": 492099.3507789932
+	},
+	{
+		"position": 102,
+		"domain": "wordreference.com",
+		"count": 36004,
+		"etv": 157948.2572377585
+	},
+	{
+		"position": 103,
+		"domain": "lingea.cz",
+		"count": 35875,
+		"etv": 850014.1759077925
+	},
+	{
+		"position": 104,
+		"domain": "pravda.sk",
+		"count": 35675,
+		"etv": 46067.39542189613
+	},
+	{
+		"position": 105,
+		"domain": "vareni.cz",
+		"count": 35208,
+		"etv": 318734.89285217226
+	},
+	{
+		"position": 106,
+		"domain": "odpovedi.cz",
+		"count": 35144,
+		"etv": 164278.21723552234
+	},
+	{
+		"position": 107,
+		"domain": "pluska.sk",
+		"count": 35033,
+		"etv": 56542.974155144766
+	},
+	{
+		"position": 108,
+		"domain": "scribd.com",
+		"count": 34645,
+		"etv": 87158.51267172024
+	},
+	{
+		"position": 109,
+		"domain": "filmozrout.cz",
+		"count": 34470,
+		"etv": 64293.49756614864
+	},
+	{
+		"position": 110,
+		"domain": "glami.cz",
+		"count": 34136,
+		"etv": 260222.3532416355
+	},
+	{
+		"position": 111,
+		"domain": "collinsdictionary.com",
+		"count": 33817,
+		"etv": 139865.7914150413
+	},
+	{
+		"position": 112,
+		"domain": "turistika.cz",
+		"count": 33740,
+		"etv": 84782.1722430326
+	},
+	{
+		"position": 113,
+		"domain": "luxor.cz",
+		"count": 33534,
+		"etv": 235989.10440532863
+	},
+	{
+		"position": 114,
+		"domain": "cas.cz",
+		"count": 33063,
+		"etv": 468610.07271174155
+	},
+	{
+		"position": 115,
+		"domain": "zive.cz",
+		"count": 32792,
+		"etv": 314768.8013991434
+	},
+	{
+		"position": 116,
+		"domain": "csfd.sk",
+		"count": 32500,
+		"etv": 35026.24796828255
+	},
+	{
+		"position": 117,
+		"domain": "e15.cz",
+		"count": 32238,
+		"etv": 206219.83838580735
+	},
+	{
+		"position": 118,
+		"domain": "invia.cz",
+		"count": 31955,
+		"etv": 750855.9936734103
+	},
+	{
+		"position": 119,
+		"domain": "favi.cz",
+		"count": 31572,
+		"etv": 488968.9043188393
+	},
+	{
+		"position": 120,
+		"domain": "notino.cz",
+		"count": 31506,
+		"etv": 542203.0326051284
+	},
+	{
+		"position": 121,
+		"domain": "hn.cz",
+		"count": 31306,
+		"etv": 148103.14657502808
+	},
+	{
+		"position": 122,
+		"domain": "euro.cz",
+		"count": 30865,
+		"etv": 170621.45716271922
+	},
+	{
+		"position": 123,
+		"domain": "idatabaze.cz",
+		"count": 30598,
+		"etv": 31049.67167290859
+	},
+	{
+		"position": 124,
+		"domain": "tiscali.cz",
+		"count": 30467,
+		"etv": 179653.34451297484
+	},
+	{
+		"position": 125,
+		"domain": "dictionary.com",
+		"count": 30362,
+		"etv": 123798.47747557983
+	},
+	{
+		"position": 126,
+		"domain": "martinus.cz",
+		"count": 30270,
+		"etv": 78594.37470469438
+	},
+	{
+		"position": 127,
+		"domain": "sauto.cz",
+		"count": 30263,
+		"etv": 1746911.3912594207
+	},
+	{
+		"position": 128,
+		"domain": "rohlik.cz",
+		"count": 29737,
+		"etv": 331556.9358766489
+	},
+	{
+		"position": 129,
+		"domain": "poradte.cz",
+		"count": 29292,
+		"etv": 57196.27079274133
+	},
+	{
+		"position": 130,
+		"domain": "yelp.com",
+		"count": 28948,
+		"etv": 131705.90287302248
+	},
+	{
+		"position": 131,
+		"domain": "foodora.cz",
+		"count": 28878,
+		"etv": 465590.22192489915
+	},
+	{
+		"position": 132,
+		"domain": "wikiwand.com",
+		"count": 28805,
+		"etv": 48485.863475577906
+	},
+	{
+		"position": 133,
+		"domain": "modrykonik.cz",
+		"count": 28725,
+		"etv": 140476.1016926393
+	},
+	{
+		"position": 134,
+		"domain": "bauhaus.cz",
+		"count": 28684,
+		"etv": 242637.88054499403
+	},
+	{
+		"position": 135,
+		"domain": "adobe.com",
+		"count": 28528,
+		"etv": 351330.9569727853
+	},
+	{
+		"position": 136,
+		"domain": "livesport.cz",
+		"count": 28425,
+		"etv": 1928404.3009262104
+	},
+	{
+		"position": 137,
+		"domain": "karaoketexty.cz",
+		"count": 27950,
+		"etv": 768994.1340066586
+	},
+	{
+		"position": 138,
+		"domain": "medium.com",
+		"count": 27923,
+		"etv": 98366.62202719413
+	},
+	{
+		"position": 139,
+		"domain": "superia.cz",
+		"count": 27873,
+		"etv": 87772.62340747006
+	},
+	{
+		"position": 140,
+		"domain": "auto.cz",
+		"count": 27756,
+		"etv": 208651.5567729883
+	},
+	{
+		"position": 141,
+		"domain": "microsoft.com",
+		"count": 27190,
+		"etv": 935974.6138364654
+	},
+	{
+		"position": 142,
+		"domain": "zalando.cz",
+		"count": 27001,
+		"etv": 485196.82565849274
+	},
+	{
+		"position": 143,
+		"domain": "sportisimo.cz",
+		"count": 26885,
+		"etv": 665576.7708347421
+	},
+	{
+		"position": 144,
+		"domain": "wikimedia.org",
+		"count": 26568,
+		"etv": 61175.13964226283
+	},
+	{
+		"position": 145,
+		"domain": "cestujlevne.com",
+		"count": 26435,
+		"etv": 434894.4362996463
+	},
+	{
+		"position": 146,
+		"domain": "sreality.cz",
+		"count": 26354,
+		"etv": 664164.5949498788
+	},
+	{
+		"position": 147,
+		"domain": "itesco.cz",
+		"count": 25988,
+		"etv": 582191.7714072186
+	},
+	{
+		"position": 148,
+		"domain": "krizovkarsky-slovnik-online.cz",
+		"count": 25894,
+		"etv": 487212.17889175564
+	},
+	{
+		"position": 149,
+		"domain": "tripadvisor.de",
+		"count": 25770,
+		"etv": 45169.19930118136
+	},
+	{
+		"position": 150,
+		"domain": "super.cz",
+		"count": 25179,
+		"etv": 377910.092457084
+	},
+	{
+		"position": 151,
+		"domain": "wordpress.com",
+		"count": 25120,
+		"etv": 43167.578087704256
+	},
+	{
+		"position": 152,
+		"domain": "portal.gov.cz",
+		"count": 24931,
+		"etv": 582337.5173300225
+	},
+	{
+		"position": 153,
+		"domain": "ikea.com",
+		"count": 24850,
+		"etv": 807830.4441201258
+	},
+	{
+		"position": 154,
+		"domain": "srovname.cz",
+		"count": 24679,
+		"etv": 64736.83332149871
+	},
+	{
+		"position": 155,
+		"domain": "dm.cz",
+		"count": 24554,
+		"etv": 484689.93652988784
+	},
+	{
+		"position": 156,
+		"domain": "ahaonline.cz",
+		"count": 24394,
+		"etv": 131138.1798142474
+	},
+	{
+		"position": 157,
+		"domain": "menicka.cz",
+		"count": 24238,
+		"etv": 413952.3072317727
+	},
+	{
+		"position": 158,
+		"domain": "decathlon.cz",
+		"count": 24093,
+		"etv": 433243.03303741105
+	},
+	{
+		"position": 159,
+		"domain": "bazos.sk",
+		"count": 24093,
+		"etv": 32604.981578473
+	},
+	{
+		"position": 160,
+		"domain": "getyourguide.com",
+		"count": 23977,
+		"etv": 189669.8694880139
+	},
+	{
+		"position": 161,
+		"domain": "genius.com",
+		"count": 23952,
+		"etv": 207317.5819610674
+	},
+	{
+		"position": 162,
+		"domain": "planeo.cz",
+		"count": 23794,
+		"etv": 328112.7155164387
+	},
+	{
+		"position": 163,
+		"domain": "bbc.com",
+		"count": 23783,
+		"etv": 435146.89506823197
+	},
+	{
+		"position": 164,
+		"domain": "steampowered.com",
+		"count": 23567,
+		"etv": 668294.7403493859
+	},
+	{
+		"position": 165,
+		"domain": "tipcars.com",
+		"count": 23314,
+		"etv": 176573.89701650105
+	},
+	{
+		"position": 166,
+		"domain": "bbc.co.uk",
+		"count": 23245,
+		"etv": 149666.66631412134
+	},
+	{
+		"position": 167,
+		"domain": "vocabulary.com",
+		"count": 23236,
+		"etv": 113969.47034800239
+	},
+	{
+		"position": 168,
+		"domain": "modio.cz",
+		"count": 23045,
+		"etv": 59896.29470899515
+	},
+	{
+		"position": 169,
+		"domain": "recepty.eu",
+		"count": 22872,
+		"etv": 15202.657643491402
+	},
+	{
+		"position": 170,
+		"domain": "edna.cz",
+		"count": 22670,
+		"etv": 175706.02181002684
+	},
+	{
+		"position": 171,
+		"domain": "znamylekar.cz",
+		"count": 22638,
+		"etv": 114655.21609485522
+	},
+	{
+		"position": 172,
+		"domain": "postavy.cz",
+		"count": 22625,
+		"etv": 246894.05265829153
+	},
+	{
+		"position": 173,
+		"domain": "goout.net",
+		"count": 22568,
+		"etv": 239408.8724081479
+	},
+	{
+		"position": 174,
+		"domain": "aktin.cz",
+		"count": 22429,
+		"etv": 391271.404211428
+	},
+	{
+		"position": 175,
+		"domain": "oneplay.cz",
+		"count": 22422,
+		"etv": 765848.170326991
+	},
+	{
+		"position": 176,
+		"domain": "ign.com",
+		"count": 22343,
+		"etv": 48734.75230302103
+	},
+	{
+		"position": 177,
+		"domain": "tripadvisor.ru",
+		"count": 22073,
+		"etv": 23853.377490237355
+	},
+	{
+		"position": 178,
+		"domain": "baumax.cz",
+		"count": 21960,
+		"etv": 216754.2866000887
+	},
+	{
+		"position": 179,
+		"domain": "gigalekarna.cz",
+		"count": 21924,
+		"etv": 169300.71105358563
+	},
+	{
+		"position": 180,
+		"domain": "reverso.net",
+		"count": 21902,
+		"etv": 28552.74473386258
+	},
+	{
+		"position": 181,
+		"domain": "europa.eu",
+		"count": 21693,
+		"etv": 532192.0030016117
+	},
+	{
+		"position": 182,
+		"domain": "unihobby.cz",
+		"count": 21672,
+		"etv": 128960.21903976239
+	},
+	{
+		"position": 183,
+		"domain": "nih.gov",
+		"count": 21667,
+		"etv": 244643.9371917341
+	},
+	{
+		"position": 184,
+		"domain": "fischer.cz",
+		"count": 21559,
+		"etv": 489668.3218443226
+	},
+	{
+		"position": 185,
+		"domain": "allocine.fr",
+		"count": 21527,
+		"etv": 20730.784157052636
+	},
+	{
+		"position": 186,
+		"domain": "cbdb.cz",
+		"count": 21444,
+		"etv": 63401.49742727354
+	},
+	{
+		"position": 187,
+		"domain": "garaz.cz",
+		"count": 21393,
+		"etv": 252572.41560654156
+	},
+	{
+		"position": 188,
+		"domain": "stefajir.cz",
+		"count": 21338,
+		"etv": 248041.64124474302
+	},
+	{
+		"position": 189,
+		"domain": "ferwer.cz",
+		"count": 21302,
+		"etv": 163803.11172506213
+	},
+	{
+		"position": 190,
+		"domain": "plex.tv",
+		"count": 21293,
+		"etv": 26551.902893185616
+	},
+	{
+		"position": 191,
+		"domain": "sluzby.cz",
+		"count": 21189,
+		"etv": 25925.27523555979
+	},
+	{
+		"position": 192,
+		"domain": "abz.cz",
+		"count": 21152,
+		"etv": 495930.2470795568
+	},
+	{
+		"position": 193,
+		"domain": "podnikatel.cz",
+		"count": 20966,
+		"etv": 36595.99741792865
+	},
+	{
+		"position": 194,
+		"domain": "ceskenoviny.cz",
+		"count": 20930,
+		"etv": 63990.642890429124
+	},
+	{
+		"position": 195,
+		"domain": "ceskestavby.cz",
+		"count": 20922,
+		"etv": 60078.06204162724
+	},
+	{
+		"position": 196,
+		"domain": "serialzone.cz",
+		"count": 20871,
+		"etv": 145821.48154650442
+	},
+	{
+		"position": 197,
+		"domain": "albert.cz",
+		"count": 20864,
+		"etv": 735090.7577015758
+	},
+	{
+		"position": 198,
+		"domain": "ekatalog.cz",
+		"count": 20752,
+		"etv": 23046.484379300848
+	},
+	{
+		"position": 199,
+		"domain": "cojeco.cz",
+		"count": 20643,
+		"etv": 53792.52030255459
+	},
+	{
+		"position": 200,
+		"domain": "maptons.com",
+		"count": 20447,
+		"etv": 23166.572778096423
+	},
+	{
+		"position": 201,
+		"domain": "doktor.cz",
+		"count": 20372,
+		"etv": 34354.9978843946
+	},
+	{
+		"position": 202,
+		"domain": "smarty.cz",
+		"count": 20275,
+		"etv": 210593.87140133977
+	},
+	{
+		"position": 203,
+		"domain": "kosmas.cz",
+		"count": 20269,
+		"etv": 64785.74672053754
+	},
+	{
+		"position": 204,
+		"domain": "sport.cz",
+		"count": 20094,
+		"etv": 381222.3844805788
+	},
+	{
+		"position": 205,
+		"domain": "wolt.com",
+		"count": 19997,
+		"etv": 277018.8902488239
+	},
+	{
+		"position": 206,
+		"domain": "tripadvisor.fr",
+		"count": 19821,
+		"etv": 24869.778942227364
+	},
+	{
+		"position": 207,
+		"domain": "zkouknout.cz",
+		"count": 19707,
+		"etv": 97624.91009536758
+	},
+	{
+		"position": 208,
+		"domain": "landigo.cz",
+		"count": 19646,
+		"etv": 197654.11649054103
+	},
+	{
+		"position": 209,
+		"domain": "srovnanicen.cz",
+		"count": 19583,
+		"etv": 12914.090773144737
+	},
+	{
+		"position": 210,
+		"domain": "finmag.cz",
+		"count": 19552,
+		"etv": 45319.68627851643
+	},
+	{
+		"position": 211,
+		"domain": "biano.cz",
+		"count": 19548,
+		"etv": 52375.54901093803
+	},
+	{
+		"position": 212,
+		"domain": "ebay.com",
+		"count": 19448,
+		"etv": 58900.490934524685
+	},
+	{
+		"position": 213,
+		"domain": "amazon.co.uk",
+		"count": 19410,
+		"etv": 19873.652785839513
+	},
+	{
+		"position": 214,
+		"domain": "zajezdy.cz",
+		"count": 19298,
+		"etv": 160039.6564981453
+	},
+	{
+		"position": 215,
+		"domain": "lidl.cz",
+		"count": 19137,
+		"etv": 1244280.409520885
+	},
+	{
+		"position": 216,
+		"domain": "tetadrogerie.cz",
+		"count": 19103,
+		"etv": 321513.91042994894
+	},
+	{
+		"position": 217,
+		"domain": "lifee.cz",
+		"count": 19087,
+		"etv": 106615.3672118932
+	},
+	{
+		"position": 218,
+		"domain": "depositphotos.com",
+		"count": 19013,
+		"etv": 20011.450479859486
+	},
+	{
+		"position": 219,
+		"domain": "drbna.cz",
+		"count": 18997,
+		"etv": 80997.96052251011
+	},
+	{
+		"position": 220,
+		"domain": "kuchynelidlu.cz",
+		"count": 18979,
+		"etv": 228332.2509490475
+	},
+	{
+		"position": 221,
+		"domain": "grokipedia.com",
+		"count": 18902,
+		"etv": 10374.635473191738
+	},
+	{
+		"position": 222,
+		"domain": "mujrozhlas.cz",
+		"count": 18894,
+		"etv": 183159.6701440718
+	},
+	{
+		"position": 223,
+		"domain": "waze.com",
+		"count": 18845,
+		"etv": 92847.75855674222
+	},
+	{
+		"position": 224,
+		"domain": "tsbohemia.cz",
+		"count": 18808,
+		"etv": 82253.75616323575
+	},
+	{
+		"position": 225,
+		"domain": "dumazahrada.cz",
+		"count": 18708,
+		"etv": 52329.990436462685
+	},
+	{
+		"position": 226,
+		"domain": "mimibazar.cz",
+		"count": 18572,
+		"etv": 23616.203814059496
+	},
+	{
+		"position": 227,
+		"domain": "labuznik.cz",
+		"count": 18565,
+		"etv": 31217.95115853846
+	},
+	{
+		"position": 228,
+		"domain": "allegro.pl",
+		"count": 18527,
+		"etv": 22268.027094291523
+	},
+	{
+		"position": 229,
+		"domain": "refresher.cz",
+		"count": 18420,
+		"etv": 46512.64644155279
+	},
+	{
+		"position": 230,
+		"domain": "eximtours.cz",
+		"count": 18416,
+		"etv": 629433.8431251012
+	},
+	{
+		"position": 231,
+		"domain": "thefreedictionary.com",
+		"count": 18414,
+		"etv": 11857.35945806466
+	},
+	{
+		"position": 232,
+		"domain": "namu.wiki",
+		"count": 18310,
+		"etv": 10416.131081487983
+	},
+	{
+		"position": 233,
+		"domain": "euc.cz",
+		"count": 18242,
+		"etv": 361343.3425477203
+	},
+	{
+		"position": 234,
+		"domain": "e-chalupy.cz",
+		"count": 18241,
+		"etv": 172406.01469096355
+	},
+	{
+		"position": 235,
+		"domain": "krizovky-slovnik.cz",
+		"count": 18185,
+		"etv": 253197.55303688906
+	},
+	{
+		"position": 236,
+		"domain": "upol.cz",
+		"count": 18173,
+		"etv": 189004.99969264492
+	},
+	{
+		"position": 237,
+		"domain": "agoda.com",
+		"count": 18046,
+		"etv": 66594.93742015585
+	},
+	{
+		"position": 238,
+		"domain": "kosik.cz",
+		"count": 17944,
+		"etv": 202191.85084136762
+	},
+	{
+		"position": 239,
+		"domain": "portalridice.cz",
+		"count": 17925,
+		"etv": 74930.53154397756
+	},
+	{
+		"position": 240,
+		"domain": "letterboxd.com",
+		"count": 17836,
+		"etv": 49259.57057781145
+	},
+	{
+		"position": 241,
+		"domain": "nechybujte.cz",
+		"count": 17835,
+		"etv": 280159.38753319345
+	},
+	{
+		"position": 242,
+		"domain": "dama.cz",
+		"count": 17816,
+		"etv": 73412.17750475183
+	},
+	{
+		"position": 243,
+		"domain": "azfirma.cz",
+		"count": 17664,
+		"etv": 31293.403655085713
+	},
+	{
+		"position": 244,
+		"domain": "github.com",
+		"count": 17658,
+		"etv": 203610.05465950072
+	},
+	{
+		"position": 245,
+		"domain": "forbes.cz",
+		"count": 17346,
+		"etv": 120572.02051418275
+	},
+	{
+		"position": 246,
+		"domain": "makro.cz",
+		"count": 17126,
+		"etv": 188464.47096808255
+	},
+	{
+		"position": 247,
+		"domain": "ticketportal.cz",
+		"count": 17068,
+		"etv": 402743.15464996547
+	},
+	{
+		"position": 248,
+		"domain": "oxfordlearnersdictionaries.com",
+		"count": 17054,
+		"etv": 67404.32938049547
+	},
+	{
+		"position": 249,
+		"domain": "mesec.cz",
+		"count": 17030,
+		"etv": 55579.4603189379
+	},
+	{
+		"position": 250,
+		"domain": "yourdictionary.com",
+		"count": 16958,
+		"etv": 14178.102348810062
+	},
+	{
+		"position": 251,
+		"domain": "navstevalekare.cz",
+		"count": 16854,
+		"etv": 67344.6292229686
+	},
+	{
+		"position": 252,
+		"domain": "dotyk.cz",
+		"count": 16755,
+		"etv": 86027.0719055403
+	},
+	{
+		"position": 253,
+		"domain": "tripadvisor.co.uk",
+		"count": 16688,
+		"etv": 26802.614724632353
+	},
+	{
+		"position": 254,
+		"domain": "decorexpro.com",
+		"count": 16622,
+		"etv": 11808.150050409138
+	},
+	{
+		"position": 255,
+		"domain": "dek.cz",
+		"count": 16600,
+		"etv": 172694.9836647138
+	},
+	{
+		"position": 256,
+		"domain": "ifauna.cz",
+		"count": 16556,
+		"etv": 148894.83568614908
+	},
+	{
+		"position": 257,
+		"domain": "expres.cz",
+		"count": 16552,
+		"etv": 126187.46941971593
+	},
+	{
+		"position": 258,
+		"domain": "ulekare.cz",
+		"count": 16541,
+		"etv": 58604.03546320461
+	},
+	{
+		"position": 259,
+		"domain": "in-pocasi.cz",
+		"count": 16523,
+		"etv": 3246374.05920941
+	},
+	{
+		"position": 260,
+		"domain": "onlineshop.cz",
+		"count": 16504,
+		"etv": 45052.35937990248
+	},
+	{
+		"position": 261,
+		"domain": "amazon.de",
+		"count": 16459,
+		"etv": 18180.228513499722
+	},
+	{
+		"position": 262,
+		"domain": "mlp.cz",
+		"count": 16440,
+		"etv": 158413.5086788945
+	},
+	{
+		"position": 263,
+		"domain": "skrz.cz",
+		"count": 16436,
+		"etv": 93725.10278278589
+	},
+	{
+		"position": 264,
+		"domain": "apollohospitals.com",
+		"count": 16410,
+		"etv": 183311.6653679572
+	},
+	{
+		"position": 265,
+		"domain": "autoscout24.cz",
+		"count": 16390,
+		"etv": 137973.95517622493
+	},
+	{
+		"position": 266,
+		"domain": "soundcloud.com",
+		"count": 16390,
+		"etv": 87542.71687706932
+	},
+	{
+		"position": 267,
+		"domain": "rossmann.cz",
+		"count": 16376,
+		"etv": 303480.626824094
+	},
+	{
+		"position": 268,
+		"domain": "jimejinak.cz",
+		"count": 16211,
+		"etv": 120681.86523739807
+	},
+	{
+		"position": 269,
+		"domain": "reflex.cz",
+		"count": 16095,
+		"etv": 91410.89921116084
+	},
+	{
+		"position": 270,
+		"domain": "mironet.cz",
+		"count": 16047,
+		"etv": 74625.88889562152
+	},
+	{
+		"position": 271,
+		"domain": "bombuj.si",
+		"count": 16006,
+		"etv": 150165.2012795154
+	},
+	{
+		"position": 272,
+		"domain": "slovniky.cz",
+		"count": 16000,
+		"etv": 203254.3454313539
+	},
+	{
+		"position": 273,
+		"domain": "tripadvisor.ie",
+		"count": 15953,
+		"etv": 20625.23766517453
+	},
+	{
+		"position": 274,
+		"domain": "prehrajto.cz",
+		"count": 15952,
+		"etv": 187350.78613230586
+	},
+	{
+		"position": 275,
+		"domain": "jenprace.cz",
+		"count": 15930,
+		"etv": 117864.42204145715
+	},
+	{
+		"position": 276,
+		"domain": "multimediaexpo.cz",
+		"count": 15853,
+		"etv": 24110.552045356482
+	},
+	{
+		"position": 277,
+		"domain": "wise.com",
+		"count": 15852,
+		"etv": 929731.2163183875
+	},
+	{
+		"position": 278,
+		"domain": "knihobot.cz",
+		"count": 15850,
+		"etv": 80343.79577038251
+	},
+	{
+		"position": 279,
+		"domain": "theguardian.com",
+		"count": 15844,
+		"etv": 49688.13135322742
+	},
+	{
+		"position": 280,
+		"domain": "cedok.cz",
+		"count": 15813,
+		"etv": 257357.34200086817
+	},
+	{
+		"position": 281,
+		"domain": "moviezone.cz",
+		"count": 15766,
+		"etv": 96329.11930537783
+	},
+	{
+		"position": 282,
+		"domain": "wikidata.org",
+		"count": 15750,
+		"etv": 17975.350426185876
+	},
+	{
+		"position": 283,
+		"domain": "regiontourist.cz",
+		"count": 15734,
+		"etv": 122963.21535623074
+	},
+	{
+		"position": 284,
+		"domain": "tyden.cz",
+		"count": 15463,
+		"etv": 28974.42142380774
+	},
+	{
+		"position": 285,
+		"domain": "serialyzadara.cz",
+		"count": 15462,
+		"etv": 147771.45230739936
+	},
+	{
+		"position": 286,
+		"domain": "cylex.cz",
+		"count": 15374,
+		"etv": 8652.429754216224
+	},
+	{
+		"position": 287,
+		"domain": "sciencedirect.com",
+		"count": 15368,
+		"etv": 83829.28841089457
+	},
+	{
+		"position": 288,
+		"domain": "tripadvisor.it",
+		"count": 15285,
+		"etv": 22742.62855956517
+	},
+	{
+		"position": 289,
+		"domain": "levnocestovani.cz",
+		"count": 15257,
+		"etv": 44982.11508900672
+	},
+	{
+		"position": 290,
+		"domain": "threads.com",
+		"count": 15197,
+		"etv": 29395.28313516453
+	},
+	{
+		"position": 291,
+		"domain": "prague.eu",
+		"count": 15138,
+		"etv": 985991.3969480377
+	},
+	{
+		"position": 292,
+		"domain": "jobs.cz",
+		"count": 15005,
+		"etv": 520344.99367550574
+	},
+	{
+		"position": 293,
+		"domain": "ldoceonline.com",
+		"count": 14939,
+		"etv": 21494.765570584685
+	},
+	{
+		"position": 294,
+		"domain": "infobel.com",
+		"count": 14924,
+		"etv": 10546.484418528154
+	},
+	{
+		"position": 295,
+		"domain": "linguee.cz",
+		"count": 14918,
+		"etv": 197831.64698041975
+	},
+	{
+		"position": 296,
+		"domain": "softonic.com",
+		"count": 14910,
+		"etv": 107638.61879036203
+	},
+	{
+		"position": 297,
+		"domain": "pisnicky-akordy.cz",
+		"count": 14873,
+		"etv": 308954.3415385932
+	},
+	{
+		"position": 298,
+		"domain": "aboutyou.cz",
+		"count": 14825,
+		"etv": 154818.58034589328
+	},
+	{
+		"position": 299,
+		"domain": "cooky.cz",
+		"count": 14755,
+		"etv": 21120.73337130621
+	},
+	{
+		"position": 300,
+		"domain": "screenrant.com",
+		"count": 14694,
+		"etv": 15536.133500561118
+	},
+	{
+		"position": 301,
+		"domain": "radio.cz",
+		"count": 14655,
+		"etv": 60229.565307362005
+	},
+	{
+		"position": 302,
+		"domain": "prace.cz",
+		"count": 14612,
+		"etv": 383753.5557194017
+	},
+	{
+		"position": 303,
+		"domain": "vlasta.cz",
+		"count": 14605,
+		"etv": 93356.06477837078
+	},
+	{
+		"position": 304,
+		"domain": "ceskehory.cz",
+		"count": 14604,
+		"etv": 214354.9564691186
+	},
+	{
+		"position": 305,
+		"domain": "langeek.co",
+		"count": 14583,
+		"etv": 15760.719302324578
+	},
+	{
+		"position": 306,
+		"domain": "navylet.cz",
+		"count": 14583,
+		"etv": 82845.20882559195
+	},
+	{
+		"position": 307,
+		"domain": "mapquest.com",
+		"count": 14548,
+		"etv": 30011.393678314984
+	},
+	{
+		"position": 308,
+		"domain": "2gis.cz",
+		"count": 14525,
+		"etv": 50175.01798437722
+	},
+	{
+		"position": 309,
+		"domain": "travelking.cz",
+		"count": 14501,
+		"etv": 150078.92077216879
+	},
+	{
+		"position": 310,
+		"domain": "metro.cz",
+		"count": 14472,
+		"etv": 96639.14875262976
+	},
+	{
+		"position": 311,
+		"domain": "eurozpravy.cz",
+		"count": 14294,
+		"etv": 34258.609311064705
+	},
+	{
+		"position": 312,
+		"domain": "dostupnyadvokat.cz",
+		"count": 14253,
+		"etv": 214425.97387578525
+	},
+	{
+		"position": 313,
+		"domain": "msn.com",
+		"count": 14251,
+		"etv": 48123.228732097894
+	},
+	{
+		"position": 314,
+		"domain": "vyletnik.cz",
+		"count": 14224,
+		"etv": 46716.77510806732
+	},
+	{
+		"position": 315,
+		"domain": "nytimes.com",
+		"count": 14191,
+		"etv": 56076.21081851795
+	},
+	{
+		"position": 316,
+		"domain": "modrykonik.sk",
+		"count": 14069,
+		"etv": 15092.789790751413
+	},
+	{
+		"position": 317,
+		"domain": "supraphonline.cz",
+		"count": 14045,
+		"etv": 171589.180643389
+	},
+	{
+		"position": 318,
+		"domain": "magistra.cz",
+		"count": 14027,
+		"etv": 107499.80625751615
+	},
+	{
+		"position": 319,
+		"domain": "csicr.cz",
+		"count": 14013,
+		"etv": 134251.1940951422
+	},
+	{
+		"position": 320,
+		"domain": "denikn.cz",
+		"count": 13909,
+		"etv": 62522.21763055585
+	},
+	{
+		"position": 321,
+		"domain": "zlatafirma.cz",
+		"count": 13885,
+		"etv": 15792.11547592096
+	},
+	{
+		"position": 322,
+		"domain": "nejlepsiceny.cz",
+		"count": 13848,
+		"etv": 25446.580765597522
+	},
+	{
+		"position": 323,
+		"domain": "odkarla.cz",
+		"count": 13843,
+		"etv": 57808.71746551618
+	},
+	{
+		"position": 324,
+		"domain": "indeed.com",
+		"count": 13838,
+		"etv": 86737.46075686254
+	},
+	{
+		"position": 325,
+		"domain": "mapaobchodu.cz",
+		"count": 13821,
+		"etv": 42363.58731530793
+	},
+	{
+		"position": 326,
+		"domain": "receptyonline.cz",
+		"count": 13791,
+		"etv": 19295.89696413651
+	},
+	{
+		"position": 327,
+		"domain": "vitalia.cz",
+		"count": 13783,
+		"etv": 25456.68580333516
+	},
+	{
+		"position": 328,
+		"domain": "etsy.com",
+		"count": 13777,
+		"etv": 26585.631079684943
+	},
+	{
+		"position": 329,
+		"domain": "fler.cz",
+		"count": 13714,
+		"etv": 58886.97959025763
+	},
+	{
+		"position": 330,
+		"domain": "eva.cz",
+		"count": 13700,
+		"etv": 60393.3670837041
+	},
+	{
+		"position": 331,
+		"domain": "jooble.org",
+		"count": 13688,
+		"etv": 164008.67312925681
+	},
+	{
+		"position": 332,
+		"domain": "weebly.com",
+		"count": 13672,
+		"etv": 21151.446723245084
+	},
+	{
+		"position": 333,
+		"domain": "meteoblue.com",
+		"count": 13660,
+		"etv": 96886.53187574074
+	},
+	{
+		"position": 334,
+		"domain": "oed.com",
+		"count": 13659,
+		"etv": 25186.69934701547
+	},
+	{
+		"position": 335,
+		"domain": "autorevue.cz",
+		"count": 13657,
+		"etv": 60147.05531442538
+	},
+	{
+		"position": 336,
+		"domain": "megaubytko.cz",
+		"count": 13644,
+		"etv": 46930.974333468825
+	},
+	{
+		"position": 337,
+		"domain": "mojelekarna.cz",
+		"count": 13632,
+		"etv": 113410.84960790165
+	},
+	{
+		"position": 338,
+		"domain": "menunet.cz",
+		"count": 13622,
+		"etv": 15431.399895863608
+	},
+	{
+		"position": 339,
+		"domain": "kaloricketabulky.cz",
+		"count": 13589,
+		"etv": 100410.68380698375
+	},
+	{
+		"position": 340,
+		"domain": "uzis.cz",
+		"count": 13560,
+		"etv": 66000.0970331449
+	},
+	{
+		"position": 341,
+		"domain": "pravednes.cz",
+		"count": 13547,
+		"etv": 90553.48621787876
+	},
+	{
+		"position": 342,
+		"domain": "echo24.cz",
+		"count": 13464,
+		"etv": 67409.06088714115
+	},
+	{
+		"position": 343,
+		"domain": "hm.com",
+		"count": 13451,
+		"etv": 177983.16368031316
+	},
+	{
+		"position": 344,
+		"domain": "steamcommunity.com",
+		"count": 13431,
+		"etv": 107886.37273852713
+	},
+	{
+		"position": 345,
+		"domain": "restaurantguru.com",
+		"count": 13403,
+		"etv": 12456.377413911745
+	},
+	{
+		"position": 346,
+		"domain": "finance.cz",
+		"count": 13396,
+		"etv": 79959.23260737397
+	},
+	{
+		"position": 347,
+		"domain": "hyperinzerce.cz",
+		"count": 13308,
+		"etv": 38898.73201261088
+	},
+	{
+		"position": 348,
+		"domain": "ordinace.cz",
+		"count": 13291,
+		"etv": 74007.3324026484
+	},
+	{
+		"position": 349,
+		"domain": "accuweather.com",
+		"count": 13283,
+		"etv": 377855.78413708694
+	},
+	{
+		"position": 350,
+		"domain": "euclekarna.cz",
+		"count": 13264,
+		"etv": 131464.90708931163
+	},
+	{
+		"position": 351,
+		"domain": "lustit.cz",
+		"count": 13251,
+		"etv": 92876.14797081053
+	},
+	{
+		"position": 352,
+		"domain": "tvguide.com",
+		"count": 13250,
+		"etv": 23397.94356093742
+	},
+	{
+		"position": 353,
+		"domain": "espn.com",
+		"count": 13237,
+		"etv": 120248.20570670813
+	},
+	{
+		"position": 354,
+		"domain": "dabingforum.cz",
+		"count": 13217,
+		"etv": 90460.64683085494
+	},
+	{
+		"position": 355,
+		"domain": "prolekare.cz",
+		"count": 13212,
+		"etv": 92824.47999884747
+	},
+	{
+		"position": 356,
+		"domain": "answear.cz",
+		"count": 13205,
+		"etv": 124057.04559604451
+	},
+	{
+		"position": 357,
+		"domain": "stoplusjednicka.cz",
+		"count": 13202,
+		"etv": 127538.23380289413
+	},
+	{
+		"position": 358,
+		"domain": "wz.cz",
+		"count": 13167,
+		"etv": 46623.87913484499
+	},
+	{
+		"position": 359,
+		"domain": "filmovamista.cz",
+		"count": 13128,
+		"etv": 51114.39600644447
+	},
+	{
+		"position": 360,
+		"domain": "najdislevu.cz",
+		"count": 13124,
+		"etv": 174891.07396960258
+	},
+	{
+		"position": 361,
+		"domain": "fandimefilmu.cz",
+		"count": 13091,
+		"etv": 67003.68167353235
+	},
+	{
+		"position": 362,
+		"domain": "wheree.com",
+		"count": 13081,
+		"etv": 19374.657218003646
+	},
+	{
+		"position": 363,
+		"domain": "kultura.cz",
+		"count": 13068,
+		"etv": 74611.76704521291
+	},
+	{
+		"position": 364,
+		"domain": "zena-in.cz",
+		"count": 12980,
+		"etv": 23963.24097108096
+	},
+	{
+		"position": 365,
+		"domain": "wikihow.com",
+		"count": 12966,
+		"etv": 45815.7011628896
+	},
+	{
+		"position": 366,
+		"domain": "sofascore.com",
+		"count": 12901,
+		"etv": 121839.68782601506
+	},
+	{
+		"position": 367,
+		"domain": "meteocentrum.cz",
+		"count": 12881,
+		"etv": 2045127.6339486372
+	},
+	{
+		"position": 368,
+		"domain": "palmknihy.cz",
+		"count": 12797,
+		"etv": 36966.420014511794
+	},
+	{
+		"position": 369,
+		"domain": "youradio.cz",
+		"count": 12793,
+		"etv": 59294.44130701572
+	},
+	{
+		"position": 370,
+		"domain": "autobazar.eu",
+		"count": 12741,
+		"etv": 17539.846986310557
+	},
+	{
+		"position": 371,
+		"domain": "rehabilitace.info",
+		"count": 12738,
+		"etv": 9710.342440005392
+	},
+	{
+		"position": 372,
+		"domain": "pixabay.com",
+		"count": 12733,
+		"etv": 247354.9719799161
+	},
+	{
+		"position": 373,
+		"domain": "moneta.cz",
+		"count": 12693,
+		"etv": 658942.898615431
+	},
+	{
+		"position": 374,
+		"domain": "martinus.sk",
+		"count": 12646,
+		"etv": 10584.130636587739
+	},
+	{
+		"position": 375,
+		"domain": "study.com",
+		"count": 12645,
+		"etv": 53012.286109296605
+	},
+	{
+		"position": 376,
+		"domain": "atlasskolstvi.cz",
+		"count": 12643,
+		"etv": 217359.0067196153
+	},
+	{
+		"position": 377,
+		"domain": "smsticket.cz",
+		"count": 12583,
+		"etv": 70476.72041028924
+	},
+	{
+		"position": 378,
+		"domain": "pravidla.cz",
+		"count": 12581,
+		"etv": 109098.57725878805
+	},
+	{
+		"position": 379,
+		"domain": "arecenze.cz",
+		"count": 12570,
+		"etv": 51254.11608046293
+	},
+	{
+		"position": 380,
+		"domain": "wander-book.com",
+		"count": 12562,
+		"etv": 82044.85169329494
+	},
+	{
+		"position": 381,
+		"domain": "lekarnaave.cz",
+		"count": 12555,
+		"etv": 281691.0103318151
+	},
+	{
+		"position": 382,
+		"domain": "volnamista.cz",
+		"count": 12523,
+		"etv": 130950.22418881208
+	},
+	{
+		"position": 383,
+		"domain": "policie.gov.cz",
+		"count": 12513,
+		"etv": 327214.8098231945
+	},
+	{
+		"position": 384,
+		"domain": "substack.com",
+		"count": 12478,
+		"etv": 18505.007645929232
+	},
+	{
+		"position": 385,
+		"domain": "maminka.cz",
+		"count": 12449,
+		"etv": 49028.72312888503
+	},
+	{
+		"position": 386,
+		"domain": "dovolena.cz",
+		"count": 12425,
+		"etv": 67570.90049397573
+	},
+	{
+		"position": 387,
+		"domain": "kompass.com",
+		"count": 12371,
+		"etv": 21366.37391399592
+	},
+	{
+		"position": 388,
+		"domain": "enbook.cz",
+		"count": 12324,
+		"etv": 28523.942929888144
+	},
+	{
+		"position": 389,
+		"domain": "biolib.cz",
+		"count": 12251,
+		"etv": 127001.6728578955
+	},
+	{
+		"position": 390,
+		"domain": "dtest.cz",
+		"count": 12235,
+		"etv": 89369.5943067167
+	},
+	{
+		"position": 391,
+		"domain": "yauto.cz",
+		"count": 12212,
+		"etv": 48197.08156901598
+	},
+	{
+		"position": 392,
+		"domain": "marianne.cz",
+		"count": 12196,
+		"etv": 48355.322317441925
+	},
+	{
+		"position": 393,
+		"domain": "kafe.cz",
+		"count": 12176,
+		"etv": 91737.49113688804
+	},
+	{
+		"position": 394,
+		"domain": "goodreads.com",
+		"count": 12163,
+		"etv": 48522.80540197529
+	},
+	{
+		"position": 395,
+		"domain": "superzajezdy.cz",
+		"count": 12139,
+		"etv": 60000.71189974435
+	},
+	{
+		"position": 396,
+		"domain": "kfilmu.net",
+		"count": 12119,
+		"etv": 30514.521050650626
+	},
+	{
+		"position": 397,
+		"domain": "xxxlutz.cz",
+		"count": 12104,
+		"etv": 97060.6585804522
+	},
+	{
+		"position": 398,
+		"domain": "navsteva-lekare.cz",
+		"count": 11942,
+		"etv": 7997.251362754032
+	},
+	{
+		"position": 399,
+		"domain": "hotely.cz",
+		"count": 11930,
+		"etv": 178607.57648282312
+	},
+	{
+		"position": 400,
+		"domain": "bonami.cz",
+		"count": 11900,
+		"etv": 67036.53289465234
+	},
+	{
+		"position": 401,
+		"domain": "baidu.com",
+		"count": 11875,
+		"etv": 19668.66204154305
+	},
+	{
+		"position": 402,
+		"domain": "topky.sk",
+		"count": 11866,
+		"etv": 34501.37949500233
+	},
+	{
+		"position": 403,
+		"domain": "mobile.de",
+		"count": 11848,
+		"etv": 203798.8716529794
+	},
+	{
+		"position": 404,
+		"domain": "jysk.cz",
+		"count": 11826,
+		"etv": 442098.8448915258
+	},
+	{
+		"position": 405,
+		"domain": "adresovna.cz",
+		"count": 11807,
+		"etv": 14319.359963694587
+	},
+	{
+		"position": 406,
+		"domain": "ziveobce.cz",
+		"count": 11787,
+		"etv": 30053.441615767777
+	},
+	{
+		"position": 407,
+		"domain": "atlaso.cz",
+		"count": 11783,
+		"etv": 30673.88556617871
+	},
+	{
+		"position": 408,
+		"domain": "kucharkaprodceru.cz",
+		"count": 11774,
+		"etv": 179899.7616596166
+	},
+	{
+		"position": 409,
+		"domain": "kiddle.co",
+		"count": 11762,
+		"etv": 6631.748411335051
+	},
+	{
+		"position": 410,
+		"domain": "info-praha.cz",
+		"count": 11738,
+		"etv": 33462.66304620169
+	},
+	{
+		"position": 411,
+		"domain": "nejrecept.cz",
+		"count": 11706,
+		"etv": 33956.937883729115
+	},
+	{
+		"position": 412,
+		"domain": "nkz.cz",
+		"count": 11705,
+		"etv": 42269.23062418215
+	},
+	{
+		"position": 413,
+		"domain": "researchgate.net",
+		"count": 11705,
+		"etv": 30223.455602316186
+	},
+	{
+		"position": 414,
+		"domain": "lekarnalemon.cz",
+		"count": 11701,
+		"etv": 109105.71615681984
+	},
+	{
+		"position": 415,
+		"domain": "4camping.cz",
+		"count": 11687,
+		"etv": 131171.5924116075
+	},
+	{
+		"position": 416,
+		"domain": "showbiz.cz",
+		"count": 11683,
+		"etv": 29274.80607618019
+	},
+	{
+		"position": 417,
+		"domain": "neckermann-online.cz",
+		"count": 11682,
+		"etv": 36400.483530065045
+	},
+	{
+		"position": 418,
+		"domain": "apetee.com",
+		"count": 11659,
+		"etv": 40020.362910900265
+	},
+	{
+		"position": 419,
+		"domain": "deezer.com",
+		"count": 11653,
+		"etv": 49180.74538940005
+	},
+	{
+		"position": 420,
+		"domain": "ontola.com",
+		"count": 11646,
+		"etv": 34332.02085220814
+	},
+	{
+		"position": 421,
+		"domain": "xn--lep-tma39c.tv",
+		"count": 11630,
+		"etv": 111145.56673591398
+	},
+	{
+		"position": 422,
+		"domain": "kinomaniak.cz",
+		"count": 11534,
+		"etv": 204061.9902675636
+	},
+	{
+		"position": 423,
+		"domain": "usetreno.cz",
+		"count": 11505,
+		"etv": 101274.20427329466
+	},
+	{
+		"position": 424,
+		"domain": "cvut.cz",
+		"count": 11460,
+		"etv": 158047.69425170682
+	},
+	{
+		"position": 425,
+		"domain": "yandex.ru",
+		"count": 11459,
+		"etv": 15433.075888074934
+	},
+	{
+		"position": 426,
+		"domain": "uptodown.com",
+		"count": 11394,
+		"etv": 72939.32255388983
+	},
+	{
+		"position": 427,
+		"domain": "setricestu.cz",
+		"count": 11372,
+		"etv": 26799.474862331524
+	},
+	{
+		"position": 428,
+		"domain": "receptia.cz",
+		"count": 11354,
+		"etv": 8838.804976604879
+	},
+	{
+		"position": 429,
+		"domain": "skvelecesko.cz",
+		"count": 11290,
+		"etv": 44956.6220114138
+	},
+	{
+		"position": 430,
+		"domain": "flashscore.sk",
+		"count": 11249,
+		"etv": 44436.12651971914
+	},
+	{
+		"position": 431,
+		"domain": "aliexpress.com",
+		"count": 11199,
+		"etv": 59914.25131386332
+	},
+	{
+		"position": 432,
+		"domain": "zakonyprolidi.cz",
+		"count": 11130,
+		"etv": 226867.1231964063
+	},
+	{
+		"position": 433,
+		"domain": "media24.cz",
+		"count": 11127,
+		"etv": 23686.426763527095
+	},
+	{
+		"position": 434,
+		"domain": "supermusic.cz",
+		"count": 11118,
+		"etv": 33709.47784505226
+	},
+	{
+		"position": 435,
+		"domain": "superzoo.cz",
+		"count": 11107,
+		"etv": 236924.04907548055
+	},
+	{
+		"position": 436,
+		"domain": "kompasslev.cz",
+		"count": 11100,
+		"etv": 96481.79309750162
+	},
+	{
+		"position": 437,
+		"domain": "tvtropes.org",
+		"count": 11098,
+		"etv": 12034.596018970013
+	},
+	{
+		"position": 438,
+		"domain": "banky.cz",
+		"count": 11058,
+		"etv": 95856.10570499487
+	},
+	{
+		"position": 439,
+		"domain": "trip.com",
+		"count": 11050,
+		"etv": 17270.6099555064
+	},
+	{
+		"position": 440,
+		"domain": "gymbeam.cz",
+		"count": 10996,
+		"etv": 167431.32525931112
+	},
+	{
+		"position": 441,
+		"domain": "cpzp.cz",
+		"count": 10983,
+		"etv": 88610.12917573564
+	},
+	{
+		"position": 442,
+		"domain": "people.com",
+		"count": 10975,
+		"etv": 68528.4225209374
+	},
+	{
+		"position": 443,
+		"domain": "dracik.cz",
+		"count": 10959,
+		"etv": 127197.51617043279
+	},
+	{
+		"position": 444,
+		"domain": "prostreno.cz",
+		"count": 10956,
+		"etv": 14209.829155482352
+	},
+	{
+		"position": 445,
+		"domain": "alamy.com",
+		"count": 10952,
+		"etv": 11223.837537309155
+	},
+	{
+		"position": 446,
+		"domain": "expert.cz",
+		"count": 10951,
+		"etv": 72819.81370653771
+	},
+	{
+		"position": 447,
+		"domain": "zones.sk",
+		"count": 10943,
+		"etv": 23189.286613557488
+	},
+	{
+		"position": 448,
+		"domain": "expanzo.com",
+		"count": 10939,
+		"etv": 14309.533503653482
+	},
+	{
+		"position": 449,
+		"domain": "stobklub.cz",
+		"count": 10933,
+		"etv": 103533.95292920247
+	},
+	{
+		"position": 450,
+		"domain": "trhknih.cz",
+		"count": 10915,
+		"etv": 27167.688090581447
+	},
+	{
+		"position": 451,
+		"domain": "gamerant.com",
+		"count": 10872,
+		"etv": 8814.113581363112
+	},
+	{
+		"position": 452,
+		"domain": "ceskepodcasty.cz",
+		"count": 10868,
+		"etv": 79797.30088694207
+	},
+	{
+		"position": 453,
+		"domain": "primainspirace.cz",
+		"count": 10866,
+		"etv": 14233.207042852417
+	},
+	{
+		"position": 454,
+		"domain": "olx.pl",
+		"count": 10810,
+		"etv": 19557.827821942046
+	},
+	{
+		"position": 455,
+		"domain": "cas.sk",
+		"count": 10790,
+		"etv": 29244.50904560834
+	},
+	{
+		"position": 456,
+		"domain": "blue-style.cz",
+		"count": 10785,
+		"etv": 271361.6224506721
+	},
+	{
+		"position": 457,
+		"domain": "prahanadlani.cz",
+		"count": 10779,
+		"etv": 17218.86081588082
+	},
+	{
+		"position": 458,
+		"domain": "mubi.com",
+		"count": 10745,
+		"etv": 10676.128018936142
+	},
+	{
+		"position": 459,
+		"domain": "clevelandclinic.org",
+		"count": 10694,
+		"etv": 177863.8829790596
+	},
+	{
+		"position": 460,
+		"domain": "pompo.cz",
+		"count": 10690,
+		"etv": 92460.30038024113
+	},
+	{
+		"position": 461,
+		"domain": "meteobox.cz",
+		"count": 10647,
+		"etv": 221862.36667655408
+	},
+	{
+		"position": 462,
+		"domain": "tripadvisor.nl",
+		"count": 10632,
+		"etv": 10777.048380473629
+	},
+	{
+		"position": 463,
+		"domain": "eobuv.cz",
+		"count": 10616,
+		"etv": 172124.9294726774
+	},
+	{
+		"position": 464,
+		"domain": "csas.cz",
+		"count": 10587,
+		"etv": 673116.0064394381
+	},
+	{
+		"position": 465,
+		"domain": "mistopisy.cz",
+		"count": 10579,
+		"etv": 27559.238351354375
+	},
+	{
+		"position": 466,
+		"domain": "sedesatka.cz",
+		"count": 10559,
+		"etv": 26238.191361650825
+	},
+	{
+		"position": 467,
+		"domain": "holidaycheck.de",
+		"count": 10550,
+		"etv": 12135.616915600374
+	},
+	{
+		"position": 468,
+		"domain": "yrno.cz",
+		"count": 10549,
+		"etv": 277922.8314510379
+	},
+	{
+		"position": 469,
+		"domain": "spektrumzdravi.cz",
+		"count": 10548,
+		"etv": 29516.74880171381
+	},
+	{
+		"position": 470,
+		"domain": "zahradnictvi-flos.cz",
+		"count": 10529,
+		"etv": 193700.85356493294
+	},
+	{
+		"position": 471,
+		"domain": "etymonline.com",
+		"count": 10510,
+		"etv": 6190.390705004334
+	},
+	{
+		"position": 472,
+		"domain": "wikivoyage.org",
+		"count": 10506,
+		"etv": 39950.3514163252
+	},
+	{
+		"position": 473,
+		"domain": "motorkari.cz",
+		"count": 10490,
+		"etv": 87509.0648639854
+	},
+	{
+		"position": 474,
+		"domain": "thesaurus.com",
+		"count": 10482,
+		"etv": 35369.78917213529
+	},
+	{
+		"position": 475,
+		"domain": "bergfex.cz",
+		"count": 10458,
+		"etv": 141562.7495462615
+	},
+	{
+		"position": 476,
+		"domain": "zahradnictvi-spomysl.cz",
+		"count": 10440,
+		"etv": 228997.84217781387
+	},
+	{
+		"position": 477,
+		"domain": "bambule.cz",
+		"count": 10416,
+		"etv": 117180.29816281982
+	},
+	{
+		"position": 478,
+		"domain": "betarena.cz",
+		"count": 10401,
+		"etv": 206067.9822991006
+	},
+	{
+		"position": 479,
+		"domain": "mv.gov.cz",
+		"count": 10391,
+		"etv": 218124.16724123433
+	},
+	{
+		"position": 480,
+		"domain": "tzb-info.cz",
+		"count": 10359,
+		"etv": 49989.812613086775
+	},
+	{
+		"position": 481,
+		"domain": "bezrealitky.cz",
+		"count": 10355,
+		"etv": 175262.15357770957
+	},
+	{
+		"position": 482,
+		"domain": "mpsv.cz",
+		"count": 10293,
+		"etv": 392989.6725226827
+	},
+	{
+		"position": 483,
+		"domain": "homago.cz",
+		"count": 10290,
+		"etv": 15139.697058469057
+	},
+	{
+		"position": 484,
+		"domain": "hrabovjanka.cz",
+		"count": 10265,
+		"etv": 11083.264364503324
+	},
+	{
+		"position": 485,
+		"domain": "pravopisne.cz",
+		"count": 10237,
+		"etv": 325716.4800022803
+	},
+	{
+		"position": 486,
+		"domain": "action.com",
+		"count": 10227,
+		"etv": 307893.83442156576
+	},
+	{
+		"position": 487,
+		"domain": "jaktak.cz",
+		"count": 10211,
+		"etv": 8860.491699231789
+	},
+	{
+		"position": 488,
+		"domain": "cestolino.cz",
+		"count": 10197,
+		"etv": 21454.87410504371
+	},
+	{
+		"position": 489,
+		"domain": "pracomat.cz",
+		"count": 10195,
+		"etv": 32263.954643683508
+	},
+	{
+		"position": 490,
+		"domain": "sconto.cz",
+		"count": 10165,
+		"etv": 291738.4406876378
+	},
+	{
+		"position": 491,
+		"domain": "eurofotbal.cz",
+		"count": 10120,
+		"etv": 187491.19595271535
+	},
+	{
+		"position": 492,
+		"domain": "dumy.cz",
+		"count": 10108,
+		"etv": 30106.546060578898
+	},
+	{
+		"position": 493,
+		"domain": "ebsco.com",
+		"count": 10101,
+		"etv": 73604.42423633859
+	},
+	{
+		"position": 494,
+		"domain": "allegro.sk",
+		"count": 10088,
+		"etv": 5060.534395426512
+	},
+	{
+		"position": 495,
+		"domain": "firmyvdosahu.cz",
+		"count": 10082,
+		"etv": 13599.000661049038
+	},
+	{
+		"position": 496,
+		"domain": "geeksforgeeks.org",
+		"count": 10028,
+		"etv": 59176.09608624503
+	},
+	{
+		"position": 497,
+		"domain": "tv-archiv.sk",
+		"count": 10014,
+		"etv": 11753.974138483405
+	},
+	{
+		"position": 498,
+		"domain": "tripadvisor.at",
+		"count": 9989,
+		"etv": 8166.1023563705385
+	},
+	{
+		"position": 499,
+		"domain": "healthline.com",
+		"count": 9937,
+		"etv": 74118.97784508392
+	},
+	{
+		"position": 500,
+		"domain": "mzv.gov.cz",
+		"count": 9910,
+		"etv": 268071.55333139375
+	},
+	{
+		"position": 501,
+		"domain": "edumedicare.cz",
+		"count": 9909,
+		"etv": 5997.4872462097555
+	},
+	{
+		"position": 502,
+		"domain": "kulturnimapa.cz",
+		"count": 9813,
+		"etv": 39042.190559970215
+	},
+	{
+		"position": 503,
+		"domain": "rikrek.com",
+		"count": 9805,
+		"etv": 14319.315183462575
+	},
+	{
+		"position": 504,
+		"domain": "cc.cz",
+		"count": 9790,
+		"etv": 50460.957294495776
+	},
+	{
+		"position": 505,
+		"domain": "mountfield.cz",
+		"count": 9775,
+		"etv": 218311.73792516068
+	},
+	{
+		"position": 506,
+		"domain": "ventusky.com",
+		"count": 9763,
+		"etv": 246583.27687016502
+	},
+	{
+		"position": 507,
+		"domain": "idealo.de",
+		"count": 9748,
+		"etv": 4037.6858509536833
+	},
+	{
+		"position": 508,
+		"domain": "transfermarkt.com",
+		"count": 9748,
+		"etv": 88521.04709357582
+	},
+	{
+		"position": 509,
+		"domain": "theses.cz",
+		"count": 9741,
+		"etv": 30481.07279335335
+	},
+	{
+		"position": 510,
+		"domain": "radynacestu.cz",
+		"count": 9715,
+		"etv": 244068.2051256243
+	},
+	{
+		"position": 511,
+		"domain": "vinted.cz",
+		"count": 9689,
+		"etv": 184267.07023253106
+	},
+	{
+		"position": 512,
+		"domain": "mivemi.cz",
+		"count": 9685,
+		"etv": 17268.871813878417
+	},
+	{
+		"position": 513,
+		"domain": "milujivareni.cz",
+		"count": 9675,
+		"etv": 11201.765130897984
+	},
+	{
+		"position": 514,
+		"domain": "tourismato.cz",
+		"count": 9660,
+		"etv": 15350.258073320612
+	},
+	{
+		"position": 515,
+		"domain": "trustpilot.com",
+		"count": 9649,
+		"etv": 135570.30684974417
+	},
+	{
+		"position": 516,
+		"domain": "recenze.cz",
+		"count": 9634,
+		"etv": 95662.108693216
+	},
+	{
+		"position": 517,
+		"domain": "xzone.cz",
+		"count": 9632,
+		"etv": 56770.43780461326
+	},
+	{
+		"position": 518,
+		"domain": "webnode.sk",
+		"count": 9582,
+		"etv": 9782.602799743414
+	},
+	{
+		"position": 519,
+		"domain": "o2.cz",
+		"count": 9578,
+		"etv": 214633.45385267772
+	},
+	{
+		"position": 520,
+		"domain": "mp.cz",
+		"count": 9567,
+		"etv": 291757.23025967553
+	},
+	{
+		"position": 521,
+		"domain": "cnn.com",
+		"count": 9560,
+		"etv": 97320.93422629684
+	},
+	{
+		"position": 522,
+		"domain": "svetzeny.cz",
+		"count": 9528,
+		"etv": 26297.381957530975
+	},
+	{
+		"position": 523,
+		"domain": "babyonline.cz",
+		"count": 9525,
+		"etv": 38042.46616590023
+	},
+	{
+		"position": 524,
+		"domain": "etravel.cz",
+		"count": 9523,
+		"etv": 51566.85558965616
+	},
+	{
+		"position": 525,
+		"domain": "hlidacstatu.cz",
+		"count": 9522,
+		"etv": 93921.97346410342
+	},
+	{
+		"position": 526,
+		"domain": "filmovyprehled.cz",
+		"count": 9501,
+		"etv": 91508.79223807529
+	},
+	{
+		"position": 527,
+		"domain": "chovzvirat.cz",
+		"count": 9466,
+		"etv": 40685.897841701284
+	},
+	{
+		"position": 528,
+		"domain": "khanacademy.org",
+		"count": 9458,
+		"etv": 98286.80466130935
+	},
+	{
+		"position": 529,
+		"domain": "tripadvisor.es",
+		"count": 9437,
+		"etv": 16428.042683966458
+	},
+	{
+		"position": 530,
+		"domain": "weather.com",
+		"count": 9434,
+		"etv": 73610.67574115656
+	},
+	{
+		"position": 531,
+		"domain": "obletsvet.cz",
+		"count": 9432,
+		"etv": 114822.65945813619
+	},
+	{
+		"position": 532,
+		"domain": "moebelix.cz",
+		"count": 9424,
+		"etv": 179103.5898801796
+	},
+	{
+		"position": 533,
+		"domain": "vietnam.vn",
+		"count": 9423,
+		"etv": 9582.106861555949
+	},
+	{
+		"position": 534,
+		"domain": "myloview.cz",
+		"count": 9394,
+		"etv": 5940.608697568998
+	},
+	{
+		"position": 535,
+		"domain": "turistickamapa.cz",
+		"count": 9385,
+		"etv": 33297.4983070232
+	},
+	{
+		"position": 536,
+		"domain": "treking.cz",
+		"count": 9382,
+		"etv": 36036.88547153771
+	},
+	{
+		"position": 537,
+		"domain": "alphega.cz",
+		"count": 9363,
+		"etv": 66008.70282535627
+	},
+	{
+		"position": 538,
+		"domain": "driveto.cz",
+		"count": 9359,
+		"etv": 82508.64457806386
+	},
+	{
+		"position": 539,
+		"domain": "recenzer.cz",
+		"count": 9351,
+		"etv": 38459.14830365963
+	},
+	{
+		"position": 540,
+		"domain": "flashscore.com",
+		"count": 9338,
+		"etv": 112172.18738853373
+	},
+	{
+		"position": 541,
+		"domain": "filmserver.cz",
+		"count": 9328,
+		"etv": 42783.169101946056
+	},
+	{
+		"position": 542,
+		"domain": "disneyplus.com",
+		"count": 9326,
+		"etv": 188849.5753315054
+	},
+	{
+		"position": 543,
+		"domain": "edupage.org",
+		"count": 9311,
+		"etv": 112157.94153939933
+	},
+	{
+		"position": 544,
+		"domain": "antikavion.cz",
+		"count": 9303,
+		"etv": 20762.10874691233
+	},
+	{
+		"position": 545,
+		"domain": "expedia.com",
+		"count": 9277,
+		"etv": 15630.971389185637
+	},
+	{
+		"position": 546,
+		"domain": "poznatsvet.cz",
+		"count": 9256,
+		"etv": 25048.947934884578
+	},
+	{
+		"position": 547,
+		"domain": "zenysro.cz",
+		"count": 9232,
+		"etv": 13743.981316130608
+	},
+	{
+		"position": 548,
+		"domain": "statnisprava.cz",
+		"count": 9204,
+		"etv": 136453.41317284852
+	},
+	{
+		"position": 549,
+		"domain": "rozbor-dila.cz",
+		"count": 9201,
+		"etv": 181028.06854353473
+	},
+	{
+		"position": 550,
+		"domain": "sweet.tv",
+		"count": 9197,
+		"etv": 47599.672117682174
+	},
+	{
+		"position": 551,
+		"domain": "pro-doma.cz",
+		"count": 9158,
+		"etv": 121050.99881871417
+	},
+	{
+		"position": 552,
+		"domain": "infoz.cz",
+		"count": 9158,
+		"etv": 62963.103955553845
+	},
+	{
+		"position": 553,
+		"domain": "modivo.cz",
+		"count": 9152,
+		"etv": 54939.270203148946
+	},
+	{
+		"position": 554,
+		"domain": "prezi.com",
+		"count": 9103,
+		"etv": 8247.765706108883
+	},
+	{
+		"position": 555,
+		"domain": "vzp.cz",
+		"count": 9094,
+		"etv": 268927.0691015385
+	},
+	{
+		"position": 556,
+		"domain": "azet.sk",
+		"count": 9075,
+		"etv": 28849.46394382231
+	},
+	{
+		"position": 557,
+		"domain": "vylustime.cz",
+		"count": 9050,
+		"etv": 47217.97695712745
+	},
+	{
+		"position": 558,
+		"domain": "festivaly.eu",
+		"count": 9050,
+		"etv": 43510.74068057723
+	},
+	{
+		"position": 559,
+		"domain": "gamespot.com",
+		"count": 9014,
+		"etv": 17476.232997555286
+	},
+	{
+		"position": 560,
+		"domain": "gramodesky.cz",
+		"count": 9000,
+		"etv": 90483.89077544399
+	},
+	{
+		"position": 561,
+		"domain": "makeup.cz",
+		"count": 8999,
+		"etv": 36629.42371269502
+	},
+	{
+		"position": 562,
+		"domain": "filmnadvd.cz",
+		"count": 8988,
+		"etv": 85274.91399064101
+	},
+	{
+		"position": 563,
+		"domain": "albatrosmedia.cz",
+		"count": 8972,
+		"etv": 58305.85770226456
+	},
+	{
+		"position": 564,
+		"domain": "dudlu.cz",
+		"count": 8970,
+		"etv": 55308.44143497385
+	},
+	{
+		"position": 565,
+		"domain": "cervenykoberec.cz",
+		"count": 8968,
+		"etv": 42739.31675598957
+	},
+	{
+		"position": 566,
+		"domain": "kb.cz",
+		"count": 8884,
+		"etv": 258818.82435198873
+	},
+	{
+		"position": 567,
+		"domain": "worldometers.info",
+		"count": 8839,
+		"etv": 195268.12895877287
+	},
+	{
+		"position": 568,
+		"domain": "jenfirmy.cz",
+		"count": 8827,
+		"etv": 17163.37764556706
+	},
+	{
+		"position": 569,
+		"domain": "markiza.sk",
+		"count": 8822,
+		"etv": 33772.56626212038
+	},
+	{
+		"position": 570,
+		"domain": "lustilek.cz",
+		"count": 8792,
+		"etv": 29208.392686091363
+	},
+	{
+		"position": 571,
+		"domain": "krizovkarskyslovnik.sk",
+		"count": 8738,
+		"etv": 12097.526289520785
+	},
+	{
+		"position": 572,
+		"domain": "ceskykutil.cz",
+		"count": 8723,
+		"etv": 14111.079824786633
+	},
+	{
+		"position": 573,
+		"domain": "freepik.com",
+		"count": 8712,
+		"etv": 52811.46237637475
+	},
+	{
+		"position": 574,
+		"domain": "gettyimages.fr",
+		"count": 8693,
+		"etv": 5184.975231770426
+	},
+	{
+		"position": 575,
+		"domain": "wikihow.cz",
+		"count": 8688,
+		"etv": 17200.691615499556
+	},
+	{
+		"position": 576,
+		"domain": "nasregion.cz",
+		"count": 8673,
+		"etv": 16514.016353964806
+	},
+	{
+		"position": 577,
+		"domain": "zcu.cz",
+		"count": 8669,
+		"etv": 100705.23588671535
+	},
+	{
+		"position": 578,
+		"domain": "investing.com",
+		"count": 8665,
+		"etv": 83882.56585475989
+	},
+	{
+		"position": 579,
+		"domain": "shazam.com",
+		"count": 8632,
+		"etv": 40407.62407554872
+	},
+	{
+		"position": 580,
+		"domain": "mapotic.com",
+		"count": 8626,
+		"etv": 27629.870917534456
+	},
+	{
+		"position": 581,
+		"domain": "kondice.cz",
+		"count": 8626,
+		"etv": 20315.06879246421
+	},
+	{
+		"position": 582,
+		"domain": "filmaffinity.com",
+		"count": 8619,
+		"etv": 5067.2352496590465
+	},
+	{
+		"position": 583,
+		"domain": "cnet.com",
+		"count": 8607,
+		"etv": 13951.732210619375
+	},
+	{
+		"position": 584,
+		"domain": "oma.sk",
+		"count": 8593,
+		"etv": 11775.753567159176
+	},
+	{
+		"position": 585,
+		"domain": "pons.com",
+		"count": 8586,
+		"etv": 14585.960276430473
+	},
+	{
+		"position": 586,
+		"domain": "stackexchange.com",
+		"count": 8586,
+		"etv": 25335.37935156934
+	},
+	{
+		"position": 587,
+		"domain": "aaaauto.cz",
+		"count": 8557,
+		"etv": 107471.63636823371
+	},
+	{
+		"position": 588,
+		"domain": "sita.sk",
+		"count": 8536,
+		"etv": 6342.072522385046
+	},
+	{
+		"position": 589,
+		"domain": "medvik.cz",
+		"count": 8520,
+		"etv": 41896.54350009374
+	},
+	{
+		"position": 590,
+		"domain": "ceskereality.cz",
+		"count": 8509,
+		"etv": 57591.87859790027
+	},
+	{
+		"position": 591,
+		"domain": "drevostavitel.cz",
+		"count": 8491,
+		"etv": 43260.443353518844
+	},
+	{
+		"position": 592,
+		"domain": "valka.cz",
+		"count": 8467,
+		"etv": 46614.69970837049
+	},
+	{
+		"position": 593,
+		"domain": "jrc.cz",
+		"count": 8466,
+		"etv": 90917.72213624418
+	},
+	{
+		"position": 594,
+		"domain": "tui.cz",
+		"count": 8458,
+		"etv": 73764.96756097488
+	},
+	{
+		"position": 595,
+		"domain": "varimedobroty.cz",
+		"count": 8458,
+		"etv": 5356.626346664503
+	},
+	{
+		"position": 596,
+		"domain": "csob.cz",
+		"count": 8456,
+		"etv": 457236.89738791063
+	},
+	{
+		"position": 597,
+		"domain": "businessinfo.cz",
+		"count": 8428,
+		"etv": 95770.41042307764
+	},
+	{
+		"position": 598,
+		"domain": "sportskeeda.com",
+		"count": 8426,
+		"etv": 4622.953581284732
+	},
+	{
+		"position": 599,
+		"domain": "i-divadlo.cz",
+		"count": 8409,
+		"etv": 165104.98010185733
+	},
+	{
+		"position": 600,
+		"domain": "xbox.com",
+		"count": 8388,
+		"etv": 96849.21337578632
+	},
+	{
+		"position": 601,
+		"domain": "forbes.com",
+		"count": 8382,
+		"etv": 35042.57958167419
+	},
+	{
+		"position": 602,
+		"domain": "mundo.cz",
+		"count": 8371,
+		"etv": 232515.50556874648
+	},
+	{
+		"position": 603,
+		"domain": "zivotvcesku.cz",
+		"count": 8366,
+		"etv": 68087.29156713001
+	},
+	{
+		"position": 604,
+		"domain": "recenzopedia.cz",
+		"count": 8361,
+		"etv": 5167.095656828955
+	},
+	{
+		"position": 605,
+		"domain": "autoweb.cz",
+		"count": 8358,
+		"etv": 21956.03070623614
+	},
+	{
+		"position": 606,
+		"domain": "xe.com",
+		"count": 8354,
+		"etv": 282580.96031132154
+	},
+	{
+		"position": 607,
+		"domain": "svetandroida.cz",
+		"count": 8352,
+		"etv": 22531.414309423417
+	},
+	{
+		"position": 608,
+		"domain": "skrblik.cz",
+		"count": 8334,
+		"etv": 8902.840239588171
+	},
+	{
+		"position": 609,
+		"domain": "dobryslovnik.cz",
+		"count": 8330,
+		"etv": 13173.479386083782
+	},
+	{
+		"position": 610,
+		"domain": "revolut.com",
+		"count": 8328,
+		"etv": 399999.45648866333
+	},
+	{
+		"position": 611,
+		"domain": "eduself.sk",
+		"count": 8327,
+		"etv": 10076.030809607357
+	},
+	{
+		"position": 612,
+		"domain": "douglas.cz",
+		"count": 8320,
+		"etv": 145195.68655238487
+	},
+	{
+		"position": 613,
+		"domain": "hokej.cz",
+		"count": 8264,
+		"etv": 212057.4807099905
+	},
+	{
+		"position": 614,
+		"domain": "discogs.com",
+		"count": 8239,
+		"etv": 14218.422784570605
+	},
+	{
+		"position": 615,
+		"domain": "footshop.cz",
+		"count": 8220,
+		"etv": 182128.03166679665
+	},
+	{
+		"position": 616,
+		"domain": "ptejteseknihovny.cz",
+		"count": 8218,
+		"etv": 98031.96503232606
+	},
+	{
+		"position": 617,
+		"domain": "chip.cz",
+		"count": 8206,
+		"etv": 42645.848137781024
+	},
+	{
+		"position": 618,
+		"domain": "cinemagia.ro",
+		"count": 8191,
+		"etv": 4958.8016958497465
+	},
+	{
+		"position": 619,
+		"domain": "sktorrent.eu",
+		"count": 8189,
+		"etv": 22579.360157066956
+	},
+	{
+		"position": 620,
+		"domain": "realingo.cz",
+		"count": 8180,
+		"etv": 21406.416476827115
+	},
+	{
+		"position": 621,
+		"domain": "atlasceska.cz",
+		"count": 8175,
+		"etv": 19120.92882182449
+	},
+	{
+		"position": 622,
+		"domain": "zahrada-cs.com",
+		"count": 8155,
+		"etv": 6790.696185532957
+	},
+	{
+		"position": 623,
+		"domain": "indiatimes.com",
+		"count": 8142,
+		"etv": 15022.200238792226
+	},
+	{
+		"position": 624,
+		"domain": "parlamentnilisty.cz",
+		"count": 8109,
+		"etv": 252834.85182695836
+	},
+	{
+		"position": 625,
+		"domain": "estav.cz",
+		"count": 8101,
+		"etv": 39776.33324749954
+	},
+	{
+		"position": 626,
+		"domain": "frekvence1.cz",
+		"count": 8097,
+		"etv": 55036.56279844232
+	},
+	{
+		"position": 627,
+		"domain": "kinotip2.cz",
+		"count": 8093,
+		"etv": 25564.56612599641
+	},
+	{
+		"position": 628,
+		"domain": "postaonline.cz",
+		"count": 8088,
+		"etv": 502623.7050199378
+	},
+	{
+		"position": 629,
+		"domain": "skyscanner.cz",
+		"count": 8070,
+		"etv": 290756.9495992828
+	},
+	{
+		"position": 630,
+		"domain": "najdise.cz",
+		"count": 8069,
+		"etv": 70490.19553364255
+	},
+	{
+		"position": 631,
+		"domain": "forum24.cz",
+		"count": 8047,
+		"etv": 99427.47428921796
+	},
+	{
+		"position": 632,
+		"domain": "helpforenglish.cz",
+		"count": 8021,
+		"etv": 166488.88967826404
+	},
+	{
+		"position": 633,
+		"domain": "hotel.cz",
+		"count": 7976,
+		"etv": 39173.376495597884
+	},
+	{
+		"position": 634,
+		"domain": "agel.cz",
+		"count": 7971,
+		"etv": 95016.46312973462
+	},
+	{
+		"position": 635,
+		"domain": "invia.sk",
+		"count": 7968,
+		"etv": 5336.546983813867
+	},
+	{
+		"position": 636,
+		"domain": "ereality.cz",
+		"count": 7962,
+		"etv": 14770.872810555622
+	},
+	{
+		"position": 637,
+		"domain": "prvni-lekarna.cz",
+		"count": 7952,
+		"etv": 68145.21395385079
+	},
+	{
+		"position": 638,
+		"domain": "praha.eu",
+		"count": 7946,
+		"etv": 316730.3464849517
+	},
+	{
+		"position": 639,
+		"domain": "vitalpoint.cz",
+		"count": 7922,
+		"etv": 45640.37718539499
+	},
+	{
+		"position": 640,
+		"domain": "sms.cz",
+		"count": 7907,
+		"etv": 36266.31052361429
+	},
+	{
+		"position": 641,
+		"domain": "abicko.cz",
+		"count": 7890,
+		"etv": 38342.60939006135
+	},
+	{
+		"position": 642,
+		"domain": "fashiola.cz",
+		"count": 7882,
+		"etv": 52515.32535321824
+	},
+	{
+		"position": 643,
+		"domain": "snow.cz",
+		"count": 7860,
+		"etv": 122496.12074181251
+	},
+	{
+		"position": 644,
+		"domain": "sparkys.cz",
+		"count": 7844,
+		"etv": 72761.42894538864
+	},
+	{
+		"position": 645,
+		"domain": "reknihy.cz",
+		"count": 7837,
+		"etv": 27679.203881518915
+	},
+	{
+		"position": 646,
+		"domain": "muziker.cz",
+		"count": 7830,
+		"etv": 60234.660142444074
+	},
+	{
+		"position": 647,
+		"domain": "archive.org",
+		"count": 7828,
+		"etv": 44110.52783069573
+	},
+	{
+		"position": 648,
+		"domain": "hnonline.sk",
+		"count": 7807,
+		"etv": 11766.160495990887
+	},
+	{
+		"position": 649,
+		"domain": "vdict.com",
+		"count": 7795,
+		"etv": 7139.179995369166
+	},
+	{
+		"position": 650,
+		"domain": "sancedetem.cz",
+		"count": 7782,
+		"etv": 78832.56447017565
+	},
+	{
+		"position": 651,
+		"domain": "hrady.cz",
+		"count": 7781,
+		"etv": 28313.327827829868
+	},
+	{
+		"position": 652,
+		"domain": "cena-vykon.cz",
+		"count": 7770,
+		"etv": 48893.03669344075
+	},
+	{
+		"position": 653,
+		"domain": "tripadvisor.com.tr",
+		"count": 7757,
+		"etv": 8375.029900053516
+	},
+	{
+		"position": 654,
+		"domain": "vivantis.cz",
+		"count": 7753,
+		"etv": 48825.22836966254
+	},
+	{
+		"position": 655,
+		"domain": "globus.cz",
+		"count": 7720,
+		"etv": 277895.4970348701
+	},
+	{
+		"position": 656,
+		"domain": "kaina24.lt",
+		"count": 7709,
+		"etv": 2507.6974972058088
+	},
+	{
+		"position": 657,
+		"domain": "hotelypenziony.cz",
+		"count": 7709,
+		"etv": 12636.17620085366
+	},
+	{
+		"position": 658,
+		"domain": "adc.sk",
+		"count": 7702,
+		"etv": 19769.646714994684
+	},
+	{
+		"position": 659,
+		"domain": "cookidoo.cz",
+		"count": 7689,
+		"etv": 51268.3855970297
+	},
+	{
+		"position": 660,
+		"domain": "hnojik.cz",
+		"count": 7689,
+		"etv": 70686.15425593778
+	},
+	{
+		"position": 661,
+		"domain": "totalfilm.cz",
+		"count": 7673,
+		"etv": 139149.90076887608
+	},
+	{
+		"position": 662,
+		"domain": "vodafone.cz",
+		"count": 7666,
+		"etv": 265765.7310838513
+	},
+	{
+		"position": 663,
+		"domain": "tripadvisor.in",
+		"count": 7662,
+		"etv": 11971.666381279007
+	},
+	{
+		"position": 664,
+		"domain": "tradicnirecepty.cz",
+		"count": 7651,
+		"etv": 6017.019648693502
+	},
+	{
+		"position": 665,
+		"domain": "rostlinky.cz",
+		"count": 7640,
+		"etv": 76225.81322664954
+	},
+	{
+		"position": 666,
+		"domain": "autohled.cz",
+		"count": 7624,
+		"etv": 88870.30771404132
+	},
+	{
+		"position": 667,
+		"domain": "mediately.co",
+		"count": 7616,
+		"etv": 102180.6793889124
+	},
+	{
+		"position": 668,
+		"domain": "autosalon.tv",
+		"count": 7615,
+		"etv": 33544.87869607471
+	},
+	{
+		"position": 669,
+		"domain": "intersport.cz",
+		"count": 7612,
+		"etv": 41071.13516307622
+	},
+	{
+		"position": 670,
+		"domain": "videa.hu",
+		"count": 7611,
+		"etv": 5811.717598216608
+	},
+	{
+		"position": 671,
+		"domain": "parfemy-elnino.cz",
+		"count": 7603,
+		"etv": 76424.94670607708
+	},
+	{
+		"position": 672,
+		"domain": "c-and-a.com",
+		"count": 7598,
+		"etv": 94455.5879573077
+	},
+	{
+		"position": 673,
+		"domain": "ceneo.pl",
+		"count": 7597,
+		"etv": 4722.316285079345
+	},
+	{
+		"position": 674,
+		"domain": "lingolandedu.com",
+		"count": 7520,
+		"etv": 3892.7050009611994
+	},
+	{
+		"position": 675,
+		"domain": "vmd-drogerie.cz",
+		"count": 7514,
+		"etv": 15404.525609757751
+	},
+	{
+		"position": 676,
+		"domain": "mobilenet.cz",
+		"count": 7479,
+		"etv": 46207.156961085275
+	},
+	{
+		"position": 677,
+		"domain": "brno.cz",
+		"count": 7459,
+		"etv": 168609.0049948208
+	},
+	{
+		"position": 678,
+		"domain": "jidlo.cz",
+		"count": 7456,
+		"etv": 5030.177276788279
+	},
+	{
+		"position": 679,
+		"domain": "o-hotel.cz",
+		"count": 7455,
+		"etv": 5557.033641979098
+	},
+	{
+		"position": 680,
+		"domain": "vitalion.cz",
+		"count": 7441,
+		"etv": 9993.604463282973
+	},
+	{
+		"position": 681,
+		"domain": "sledujfilmy.io",
+		"count": 7440,
+		"etv": 9072.15802698955
+	},
+	{
+		"position": 682,
+		"domain": "zdravotniregistr.cz",
+		"count": 7436,
+		"etv": 36457.74459198117
+	},
+	{
+		"position": 683,
+		"domain": "webmd.com",
+		"count": 7429,
+		"etv": 38500.44529973343
+	},
+	{
+		"position": 684,
+		"domain": "tripomatic.com",
+		"count": 7412,
+		"etv": 10131.736667126417
+	},
+	{
+		"position": 685,
+		"domain": "playstation.com",
+		"count": 7369,
+		"etv": 188134.75118472055
+	},
+	{
+		"position": 686,
+		"domain": "tripadvisor.se",
+		"count": 7362,
+		"etv": 7061.4516472462565
+	},
+	{
+		"position": 687,
+		"domain": "nejbaby.cz",
+		"count": 7361,
+		"etv": 24442.441302590072
+	},
+	{
+		"position": 688,
+		"domain": "kataloglekaru.cz",
+		"count": 7353,
+		"etv": 3550.3904019203037
+	},
+	{
+		"position": 689,
+		"domain": "slunecno.cz",
+		"count": 7323,
+		"etv": 62511.07954199053
+	},
+	{
+		"position": 690,
+		"domain": "autokelly.cz",
+		"count": 7313,
+		"etv": 198194.92868847027
+	},
+	{
+		"position": 691,
+		"domain": "cd.cz",
+		"count": 7307,
+		"etv": 493163.0394930113
+	},
+	{
+		"position": 692,
+		"domain": "iglanc.cz",
+		"count": 7303,
+		"etv": 41398.34155997075
+	},
+	{
+		"position": 693,
+		"domain": "virtualtravel.cz",
+		"count": 7298,
+		"etv": 28413.799636224285
+	},
+	{
+		"position": 694,
+		"domain": "netkatalog.cz",
+		"count": 7288,
+		"etv": 6237.229617841542
+	},
+	{
+		"position": 695,
+		"domain": "billa.cz",
+		"count": 7288,
+		"etv": 394847.70566023886
+	},
+	{
+		"position": 696,
+		"domain": "netfirmy.cz",
+		"count": 7274,
+		"etv": 6776.952369607985
+	},
+	{
+		"position": 697,
+		"domain": "realitycechy.cz",
+		"count": 7262,
+		"etv": 43449.912156458944
+	},
+	{
+		"position": 698,
+		"domain": "kytary.cz",
+		"count": 7260,
+		"etv": 123913.52667186409
+	},
+	{
+		"position": 699,
+		"domain": "mayoclinic.org",
+		"count": 7259,
+		"etv": 124930.08587541059
+	},
+	{
+		"position": 700,
+		"domain": "ferpotravina.cz",
+		"count": 7247,
+		"etv": 60901.04319522157
+	},
+	{
+		"position": 701,
+		"domain": "zara.com",
+		"count": 7244,
+		"etv": 130131.00838897564
+	},
+	{
+		"position": 702,
+		"domain": "vylety-zabava.cz",
+		"count": 7209,
+		"etv": 34475.67354527861
+	},
+	{
+		"position": 703,
+		"domain": "infopedia.cz",
+		"count": 7208,
+		"etv": 12828.14769489877
+	},
+	{
+		"position": 704,
+		"domain": "jcu.cz",
+		"count": 7186,
+		"etv": 64335.45374544151
+	},
+	{
+		"position": 705,
+		"domain": "zoohit.cz",
+		"count": 7183,
+		"etv": 69822.09328107536
+	},
+	{
+		"position": 706,
+		"domain": "trivago.cz",
+		"count": 7181,
+		"etv": 93229.93240531161
+	},
+	{
+		"position": 707,
+		"domain": "en-academic.com",
+		"count": 7154,
+		"etv": 2690.839825671166
+	},
+	{
+		"position": 708,
+		"domain": "pgcr.cz",
+		"count": 7153,
+		"etv": 15420.03176699765
+	},
+	{
+		"position": 709,
+		"domain": "vaschovatel.cz",
+		"count": 7144,
+		"etv": 74128.14527249709
+	},
+	{
+		"position": 710,
+		"domain": "urbandictionary.com",
+		"count": 7138,
+		"etv": 13301.75221735984
+	},
+	{
+		"position": 711,
+		"domain": "techradar.com",
+		"count": 7137,
+		"etv": 7709.653849856928
+	},
+	{
+		"position": 712,
+		"domain": "independent.co.uk",
+		"count": 7136,
+		"etv": 5837.027184788138
+	},
+	{
+		"position": 713,
+		"domain": "primadoma.tv",
+		"count": 7115,
+		"etv": 6193.375079227611
+	},
+	{
+		"position": 714,
+		"domain": "diki.pl",
+		"count": 7106,
+		"etv": 6370.693865511566
+	},
+	{
+		"position": 715,
+		"domain": "info-cechy.cz",
+		"count": 7099,
+		"etv": 9486.958403559402
+	},
+	{
+		"position": 716,
+		"domain": "letras.mus.br",
+		"count": 7087,
+		"etv": 14597.202027674764
+	},
+	{
+		"position": 717,
+		"domain": "zahrada.cz",
+		"count": 7084,
+		"etv": 12514.20309598744
+	},
+	{
+		"position": 718,
+		"domain": "vikendovepeceni.cz",
+		"count": 7051,
+		"etv": 140944.69497022592
+	},
+	{
+		"position": 719,
+		"domain": "yousongs.cz",
+		"count": 7045,
+		"etv": 40385.26837984286
+	},
+	{
+		"position": 720,
+		"domain": "csu.gov.cz",
+		"count": 7041,
+		"etv": 160631.511009885
+	},
+	{
+		"position": 721,
+		"domain": "teraz.sk",
+		"count": 7032,
+		"etv": 5854.421364983544
+	},
+	{
+		"position": 722,
+		"domain": "spa.cz",
+		"count": 7029,
+		"etv": 114839.44522095285
+	},
+	{
+		"position": 723,
+		"domain": "moviepilot.de",
+		"count": 7026,
+		"etv": 3414.1495514642447
+	},
+	{
+		"position": 724,
+		"domain": "zarukakvalit.cz",
+		"count": 7025,
+		"etv": 8766.573961166665
+	},
+	{
+		"position": 725,
+		"domain": "autovylet.cz",
+		"count": 7021,
+		"etv": 34082.90257212892
+	},
+	{
+		"position": 726,
+		"domain": "wanderlog.com",
+		"count": 7020,
+		"etv": 12288.670475177467
+	},
+	{
+		"position": 727,
+		"domain": "nike.com",
+		"count": 6983,
+		"etv": 224781.45170523413
+	},
+	{
+		"position": 728,
+		"domain": "rockpoint.cz",
+		"count": 6975,
+		"etv": 72822.47138620913
+	},
+	{
+		"position": 729,
+		"domain": "wikyhracky.cz",
+		"count": 6975,
+		"etv": 26363.496955830604
+	},
+	{
+		"position": 730,
+		"domain": "cars.cz",
+		"count": 6971,
+		"etv": 25359.90543697588
+	},
+	{
+		"position": 731,
+		"domain": "reservio.cz",
+		"count": 6966,
+		"etv": 58279.707481460646
+	},
+	{
+		"position": 732,
+		"domain": "harvard.edu",
+		"count": 6940,
+		"etv": 34892.729088649154
+	},
+	{
+		"position": 733,
+		"domain": "famousbirthdays.com",
+		"count": 6936,
+		"etv": 24753.015641044825
+	},
+	{
+		"position": 734,
+		"domain": "vsb.cz",
+		"count": 6933,
+		"etv": 94618.65781177767
+	},
+	{
+		"position": 735,
+		"domain": "nejlevnejsi-knihy.cz",
+		"count": 6910,
+		"etv": 24665.302746476606
+	},
+	{
+		"position": 736,
+		"domain": "auta.cz",
+		"count": 6907,
+		"etv": 12723.162924792618
+	},
+	{
+		"position": 737,
+		"domain": "globusonline.cz",
+		"count": 6907,
+		"etv": 35548.976499028504
+	},
+	{
+		"position": 738,
+		"domain": "penziony.cz",
+		"count": 6905,
+		"etv": 8208.732727257535
+	},
+	{
+		"position": 739,
+		"domain": "dupe.cz",
+		"count": 6902,
+		"etv": 15349.307922273874
+	},
+	{
+		"position": 740,
+		"domain": "timeanddate.com",
+		"count": 6894,
+		"etv": 141851.1337379273
+	},
+	{
+		"position": 741,
+		"domain": "chmi.cz",
+		"count": 6877,
+		"etv": 3536305.9269092567
+	},
+	{
+		"position": 742,
+		"domain": "ekrizovky.cz",
+		"count": 6864,
+		"etv": 28626.120036687702
+	},
+	{
+		"position": 743,
+		"domain": "telly.cz",
+		"count": 6841,
+		"etv": 139368.45651468262
+	},
+	{
+		"position": 744,
+		"domain": "vista.com",
+		"count": 6840,
+		"etv": 18093.94594963081
+	},
+	{
+		"position": 745,
+		"domain": "najserialy.io",
+		"count": 6826,
+		"etv": 112471.98405950703
+	},
+	{
+		"position": 746,
+		"domain": "sousede.cz",
+		"count": 6824,
+		"etv": 12340.274032156914
+	},
+	{
+		"position": 747,
+		"domain": "otomoto.pl",
+		"count": 6823,
+		"etv": 7149.5851951390505
+	},
+	{
+		"position": 748,
+		"domain": "airstop.cz",
+		"count": 6817,
+		"etv": 25129.675295874476
+	},
+	{
+		"position": 749,
+		"domain": "primanapady.cz",
+		"count": 6797,
+		"etv": 7211.912678677589
+	},
+	{
+		"position": 750,
+		"domain": "fischer.sk",
+		"count": 6784,
+		"etv": 4015.1853032764047
+	},
+	{
+		"position": 751,
+		"domain": "srovnejto.cz",
+		"count": 6784,
+		"etv": 54615.61158201285
+	},
+	{
+		"position": 752,
+		"domain": "pexels.com",
+		"count": 6772,
+		"etv": 74305.88998109475
+	},
+	{
+		"position": 753,
+		"domain": "meteoskop.cz",
+		"count": 6770,
+		"etv": 334952.58533997834
+	},
+	{
+		"position": 754,
+		"domain": "dreamstime.com",
+		"count": 6760,
+		"etv": 4679.705008443445
+	},
+	{
+		"position": 755,
+		"domain": "lego.com",
+		"count": 6752,
+		"etv": 237035.084269654
+	},
+	{
+		"position": 756,
+		"domain": "hotels.com",
+		"count": 6751,
+		"etv": 8449.464600320905
+	},
+	{
+		"position": 757,
+		"domain": "collider.com",
+		"count": 6746,
+		"etv": 8373.114005664364
+	},
+	{
+		"position": 758,
+		"domain": "skysports.com",
+		"count": 6742,
+		"etv": 29049.392512064427
+	},
+	{
+		"position": 759,
+		"domain": "patient1.cz",
+		"count": 6739,
+		"etv": 7326.871531674638
+	},
+	{
+		"position": 760,
+		"domain": "cbr.com",
+		"count": 6735,
+		"etv": 7140.300003504381
+	},
+	{
+		"position": 761,
+		"domain": "shabdkosh.com",
+		"count": 6734,
+		"etv": 4999.416975475848
+	},
+	{
+		"position": 762,
+		"domain": "drmax.sk",
+		"count": 6733,
+		"etv": 10009.989258486778
+	},
+	{
+		"position": 763,
+		"domain": "receptynakazdyden.cz",
+		"count": 6731,
+		"etv": 66319.66402795911
+	},
+	{
+		"position": 764,
+		"domain": "umimefakta.cz",
+		"count": 6718,
+		"etv": 167393.06260225177
+	},
+	{
+		"position": 765,
+		"domain": "wikiquote.org",
+		"count": 6707,
+		"etv": 33154.119607299566
+	},
+	{
+		"position": 766,
+		"domain": "najdi-lekarnu.cz",
+		"count": 6706,
+		"etv": 81842.1088662576
+	},
+	{
+		"position": 767,
+		"domain": "slovnik-synonym.cz",
+		"count": 6698,
+		"etv": 89566.61208909005
+	},
+	{
+		"position": 768,
+		"domain": "planetacestovani.cz",
+		"count": 6698,
+		"etv": 13395.613096736372
+	},
+	{
+		"position": 769,
+		"domain": "4kids.cz",
+		"count": 6694,
+		"etv": 21296.525508822873
+	},
+	{
+		"position": 770,
+		"domain": "businessinsider.com",
+		"count": 6682,
+		"etv": 16036.749669486657
+	},
+	{
+		"position": 771,
+		"domain": "encyclopedia.com",
+		"count": 6665,
+		"etv": 4786.90421831049
+	},
+	{
+		"position": 772,
+		"domain": "wbs.cz",
+		"count": 6661,
+		"etv": 32820.08615151234
+	},
+	{
+		"position": 773,
+		"domain": "foreca.cz",
+		"count": 6660,
+		"etv": 61999.48437412828
+	},
+	{
+		"position": 774,
+		"domain": "skoda-auto.cz",
+		"count": 6658,
+		"etv": 220853.61149085127
+	},
+	{
+		"position": 775,
+		"domain": "globe24.cz",
+		"count": 6653,
+		"etv": 13535.575003346428
+	},
+	{
+		"position": 776,
+		"domain": "archivtv.cz",
+		"count": 6651,
+		"etv": 14611.045781921595
+	},
+	{
+		"position": 777,
+		"domain": "letras.com",
+		"count": 6643,
+		"etv": 16545.06800046563
+	},
+	{
+		"position": 778,
+		"domain": "eatbu.com",
+		"count": 6642,
+		"etv": 83679.62952237576
+	},
+	{
+		"position": 779,
+		"domain": "dennikn.sk",
+		"count": 6636,
+		"etv": 6925.3010956104845
+	},
+	{
+		"position": 780,
+		"domain": "semena.cz",
+		"count": 6626,
+		"etv": 92822.9109016601
+	},
+	{
+		"position": 781,
+		"domain": "twitch.tv",
+		"count": 6623,
+		"etv": 122355.56427750923
+	},
+	{
+		"position": 782,
+		"domain": "canva.com",
+		"count": 6623,
+		"etv": 363616.78541329876
+	},
+	{
+		"position": 783,
+		"domain": "fera24.cz",
+		"count": 6623,
+		"etv": 65542.04016017355
+	},
+	{
+		"position": 784,
+		"domain": "synonymus.cz",
+		"count": 6622,
+		"etv": 16428.567946774885
+	},
+	{
+		"position": 785,
+		"domain": "celostnimedicina.cz",
+		"count": 6614,
+		"etv": 20724.092164795846
+	},
+	{
+		"position": 786,
+		"domain": "ochutnejorech.cz",
+		"count": 6596,
+		"etv": 83988.49064837769
+	},
+	{
+		"position": 787,
+		"domain": "ruik.cz",
+		"count": 6595,
+		"etv": 31564.542430041358
+	},
+	{
+		"position": 788,
+		"domain": "kimbino.cz",
+		"count": 6593,
+		"etv": 22376.58380836062
+	},
+	{
+		"position": 789,
+		"domain": "ticketmaster.cz",
+		"count": 6586,
+		"etv": 141596.6536471527
+	},
+	{
+		"position": 790,
+		"domain": "bezhladoveni.cz",
+		"count": 6573,
+		"etv": 45425.05915905535
+	},
+	{
+		"position": 791,
+		"domain": "ucitelnice.cz",
+		"count": 6571,
+		"etv": 39189.93665241636
+	},
+	{
+		"position": 792,
+		"domain": "sinsay.com",
+		"count": 6570,
+		"etv": 163442.22990828753
+	},
+	{
+		"position": 793,
+		"domain": "igurmet.cz",
+		"count": 6566,
+		"etv": 10979.298241464421
+	},
+	{
+		"position": 794,
+		"domain": "ultimate-guitar.com",
+		"count": 6546,
+		"etv": 67472.39475337602
+	},
+	{
+		"position": 795,
+		"domain": "wordwebonline.com",
+		"count": 6536,
+		"etv": 19607.716596303508
+	},
+	{
+		"position": 796,
+		"domain": "garten.cz",
+		"count": 6526,
+		"etv": 4810.327159287408
+	},
+	{
+		"position": 797,
+		"domain": "filmstarts.de",
+		"count": 6520,
+		"etv": 3322.879005813971
+	},
+	{
+		"position": 798,
+		"domain": "smartmania.cz",
+		"count": 6513,
+		"etv": 21817.665577337146
+	},
+	{
+		"position": 799,
+		"domain": "vysokeskoly.cz",
+		"count": 6501,
+		"etv": 128435.58896980621
+	},
+	{
+		"position": 800,
+		"domain": "bolt.eu",
+		"count": 6497,
+		"etv": 51866.084294686094
+	},
+	{
+		"position": 801,
+		"domain": "oriondomacipotreby.cz",
+		"count": 6495,
+		"etv": 87974.24862433225
+	},
+	{
+		"position": 802,
+		"domain": "slunecnice.cz",
+		"count": 6494,
+		"etv": 63876.779819777235
+	},
+	{
+		"position": 803,
+		"domain": "cssz.cz",
+		"count": 6491,
+		"etv": 361961.18557322025
+	},
+	{
+		"position": 804,
+		"domain": "yr.no",
+		"count": 6483,
+		"etv": 205826.17694708146
+	},
+	{
+		"position": 805,
+		"domain": "medixa.org",
+		"count": 6481,
+		"etv": 9105.747677991167
+	},
+	{
+		"position": 806,
+		"domain": "zlatemince.cz",
+		"count": 6477,
+		"etv": 261004.7559386529
+	},
+	{
+		"position": 807,
+		"domain": "stars24.cz",
+		"count": 6467,
+		"etv": 13952.496445285156
+	},
+	{
+		"position": 808,
+		"domain": "hudy.cz",
+		"count": 6464,
+		"etv": 71428.89453146607
+	},
+	{
+		"position": 809,
+		"domain": "eurobydleni.cz",
+		"count": 6455,
+		"etv": 5824.833183458075
+	},
+	{
+		"position": 810,
+		"domain": "rakuten.tv",
+		"count": 6450,
+		"etv": 17871.68214279227
+	},
+	{
+		"position": 811,
+		"domain": "sephora.cz",
+		"count": 6449,
+		"etv": 180979.04483513348
+	},
+	{
+		"position": 812,
+		"domain": "amazon.in",
+		"count": 6447,
+		"etv": 5664.902211686596
+	},
+	{
+		"position": 813,
+		"domain": "spokojenypes.cz",
+		"count": 6447,
+		"etv": 116590.71994667873
+	},
+	{
+		"position": 814,
+		"domain": "kartago.sk",
+		"count": 6444,
+		"etv": 4707.093876076862
+	},
+	{
+		"position": 815,
+		"domain": "ekucharka.cz",
+		"count": 6441,
+		"etv": 8336.282599367201
+	},
+	{
+		"position": 816,
+		"domain": "wordhippo.com",
+		"count": 6425,
+		"etv": 12230.300977915525
+	},
+	{
+		"position": 817,
+		"domain": "konzoliste.cz",
+		"count": 6420,
+		"etv": 74310.08267270774
+	},
+	{
+		"position": 818,
+		"domain": "mojevideo.sk",
+		"count": 6413,
+		"etv": 8520.103320943192
+	},
+	{
+		"position": 819,
+		"domain": "amazon.fr",
+		"count": 6402,
+		"etv": 2959.820342408493
+	},
+	{
+		"position": 820,
+		"domain": "komoot.com",
+		"count": 6383,
+		"etv": 18974.7838474866
+	},
+	{
+		"position": 821,
+		"domain": "fnac.com",
+		"count": 6375,
+		"etv": 2600.0434250291437
+	},
+	{
+		"position": 822,
+		"domain": "ekolist.cz",
+		"count": 6374,
+		"etv": 25877.597476048395
+	},
+	{
+		"position": 823,
+		"domain": "viator.com",
+		"count": 6372,
+		"etv": 9407.11024251394
+	},
+	{
+		"position": 824,
+		"domain": "zahradkarskaporadna.cz",
+		"count": 6371,
+		"etv": 12341.657777955756
+	},
+	{
+		"position": 825,
+		"domain": "magnific.com",
+		"count": 6356,
+		"etv": 37526.96003235504
+	},
+	{
+		"position": 826,
+		"domain": "cklub.cz",
+		"count": 6345,
+		"etv": 17235.586160717532
+	},
+	{
+		"position": 827,
+		"domain": "airbnb.cz",
+		"count": 6326,
+		"etv": 20808.309207411483
+	},
+	{
+		"position": 828,
+		"domain": "pamatkovykatalog.cz",
+		"count": 6324,
+		"etv": 51894.53527566232
+	},
+	{
+		"position": 829,
+		"domain": "yandex.com",
+		"count": 6316,
+		"etv": 47305.90758760087
+	},
+	{
+		"position": 830,
+		"domain": "citybee.cz",
+		"count": 6312,
+		"etv": 44138.43803275749
+	},
+	{
+		"position": 831,
+		"domain": "knihovny.cz",
+		"count": 6305,
+		"etv": 18080.030234206468
+	},
+	{
+		"position": 832,
+		"domain": "rvp.cz",
+		"count": 6304,
+		"etv": 93789.55343948305
+	},
+	{
+		"position": 833,
+		"domain": "mo.gov.cz",
+		"count": 6296,
+		"etv": 122471.77767409384
+	},
+	{
+		"position": 834,
+		"domain": "online-slovnik.cz",
+		"count": 6279,
+		"etv": 17492.902138106525
+	},
+	{
+		"position": 835,
+		"domain": "bontonland.cz",
+		"count": 6264,
+		"etv": 40268.839230066165
+	},
+	{
+		"position": 836,
+		"domain": "linguee.com",
+		"count": 6236,
+		"etv": 12208.050621671602
+	},
+	{
+		"position": 837,
+		"domain": "izomat.cz",
+		"count": 6224,
+		"etv": 46752.538440901786
+	},
+	{
+		"position": 838,
+		"domain": "imago.cz",
+		"count": 6206,
+		"etv": 64336.29136476293
+	},
+	{
+		"position": 839,
+		"domain": "samsung.com",
+		"count": 6185,
+		"etv": 161071.33001570776
+	},
+	{
+		"position": 840,
+		"domain": "top-pojisteni.cz",
+		"count": 6183,
+		"etv": 94074.99908756465
+	},
+	{
+		"position": 841,
+		"domain": "biooo.cz",
+		"count": 6182,
+		"etv": 40111.47719269246
+	},
+	{
+		"position": 842,
+		"domain": "vegmart.cz",
+		"count": 6174,
+		"etv": 46721.16723924503
+	},
+	{
+		"position": 843,
+		"domain": "autoesa.cz",
+		"count": 6159,
+		"etv": 137904.48337420262
+	},
+	{
+		"position": 844,
+		"domain": "fxstreet.cz",
+		"count": 6154,
+		"etv": 16201.135893132538
+	},
+	{
+		"position": 845,
+		"domain": "promaminky.cz",
+		"count": 6152,
+		"etv": 13252.898877816275
+	},
+	{
+		"position": 846,
+		"domain": "wordwall.net",
+		"count": 6146,
+		"etv": 126381.67346093804
+	},
+	{
+		"position": 847,
+		"domain": "pricemania.cz",
+		"count": 6145,
+		"etv": 9853.498299481347
+	},
+	{
+		"position": 848,
+		"domain": "definitions.net",
+		"count": 6144,
+		"etv": 1983.5980007834733
+	},
+	{
+		"position": 849,
+		"domain": "easy-prace.cz",
+		"count": 6134,
+		"etv": 62956.63284814544
+	},
+	{
+		"position": 850,
+		"domain": "alza.sk",
+		"count": 6134,
+		"etv": 12365.003531327471
+	},
+	{
+		"position": 851,
+		"domain": "kamjitjist.cz",
+		"count": 6132,
+		"etv": 6070.264793386683
+	},
+	{
+		"position": 852,
+		"domain": "slevovykupon.net",
+		"count": 6130,
+		"etv": 41232.79025075212
+	},
+	{
+		"position": 853,
+		"domain": "femina.cz",
+		"count": 6121,
+		"etv": 15729.110937871039
+	},
+	{
+		"position": 854,
+		"domain": "mobilizujeme.cz",
+		"count": 6120,
+		"etv": 17972.99883514084
+	},
+	{
+		"position": 855,
+		"domain": "hodnoceni-skol.cz",
+		"count": 6098,
+		"etv": 6292.859250914305
+	},
+	{
+		"position": 856,
+		"domain": "autojournal.cz",
+		"count": 6097,
+		"etv": 26970.710921168327
+	},
+	{
+		"position": 857,
+		"domain": "womanonly.cz",
+		"count": 6094,
+		"etv": 5394.450037000701
+	},
+	{
+		"position": 858,
+		"domain": "brainmarket.cz",
+		"count": 6092,
+		"etv": 68641.45682307333
+	},
+	{
+		"position": 859,
+		"domain": "evropa2.cz",
+		"count": 6087,
+		"etv": 105147.86687756516
+	},
+	{
+		"position": 860,
+		"domain": "zalitobetonem.cz",
+		"count": 6086,
+		"etv": 6757.087893392891
+	},
+	{
+		"position": 861,
+		"domain": "cnbc.com",
+		"count": 6082,
+		"etv": 80208.44978399016
+	},
+	{
+		"position": 862,
+		"domain": "tubitv.com",
+		"count": 6072,
+		"etv": 5623.907977079973
+	},
+	{
+		"position": 863,
+		"domain": "remax-czech.cz",
+		"count": 6059,
+		"etv": 37977.62495666556
+	},
+	{
+		"position": 864,
+		"domain": "infoabsolvent.cz",
+		"count": 6058,
+		"etv": 74114.37552675791
+	},
+	{
+		"position": 865,
+		"domain": "kinopoisk.ru",
+		"count": 6051,
+		"etv": 4904.936675289646
+	},
+	{
+		"position": 866,
+		"domain": "detail.cz",
+		"count": 6046,
+		"etv": 22627.957881882787
+	},
+	{
+		"position": 867,
+		"domain": "automoli.com",
+		"count": 6042,
+		"etv": 15625.580849919468
+	},
+	{
+		"position": 868,
+		"domain": "cez.cz",
+		"count": 6040,
+		"etv": 140232.6376956012
+	},
+	{
+		"position": 869,
+		"domain": "siko.cz",
+		"count": 6032,
+		"etv": 85056.21491906978
+	},
+	{
+		"position": 870,
+		"domain": "amazon.com.au",
+		"count": 6030,
+		"etv": 3323.6309185866266
+	},
+	{
+		"position": 871,
+		"domain": "avizo.cz",
+		"count": 6024,
+		"etv": 6082.291185716167
+	},
+	{
+		"position": 872,
+		"domain": "fotbal.cz",
+		"count": 6018,
+		"etv": 94194.60810928978
+	},
+	{
+		"position": 873,
+		"domain": "nationalgeographic.cz",
+		"count": 6016,
+		"etv": 64510.8255541008
+	},
+	{
+		"position": 874,
+		"domain": "tvguru.cz",
+		"count": 6012,
+		"etv": 17474.809781866148
+	},
+	{
+		"position": 875,
+		"domain": "aol.com",
+		"count": 6007,
+		"etv": 5600.002586957067
+	},
+	{
+		"position": 876,
+		"domain": "tradingview.com",
+		"count": 5998,
+		"etv": 60439.28374704346
+	},
+	{
+		"position": 877,
+		"domain": "pocasiaradar.cz",
+		"count": 5990,
+		"etv": 142234.67567412928
+	},
+	{
+		"position": 878,
+		"domain": "klik.cz",
+		"count": 5981,
+		"etv": 61849.21322469227
+	},
+	{
+		"position": 879,
+		"domain": "usatoday.com",
+		"count": 5979,
+		"etv": 11984.242412397638
+	},
+	{
+		"position": 880,
+		"domain": "trendyol.com",
+		"count": 5977,
+		"etv": 9748.008605958894
+	},
+	{
+		"position": 881,
+		"domain": "turistickyatlas.cz",
+		"count": 5961,
+		"etv": 13128.173901632428
+	},
+	{
+		"position": 882,
+		"domain": "mendelu.cz",
+		"count": 5956,
+		"etv": 67932.30712952651
+	},
+	{
+		"position": 883,
+		"domain": "umimecesky.cz",
+		"count": 5953,
+		"etv": 285709.51544085704
+	},
+	{
+		"position": 884,
+		"domain": "navod-k-obsluze.cz",
+		"count": 5949,
+		"etv": 16820.76158677414
+	},
+	{
+		"position": 885,
+		"domain": "apkpure.com",
+		"count": 5947,
+		"etv": 13925.750989537686
+	},
+	{
+		"position": 886,
+		"domain": "thegamer.com",
+		"count": 5945,
+		"etv": 5892.830583171919
+	},
+	{
+		"position": 887,
+		"domain": "flexdog.cz",
+		"count": 5929,
+		"etv": 85953.85794514231
+	},
+	{
+		"position": 888,
+		"domain": "eberry.cz",
+		"count": 5917,
+		"etv": 7136.805512120947
+	},
+	{
+		"position": 889,
+		"domain": "unitconverters.net",
+		"count": 5912,
+		"etv": 79163.87912506796
+	},
+	{
+		"position": 890,
+		"domain": "auto-mania.cz",
+		"count": 5911,
+		"etv": 9495.737174896523
+	},
+	{
+		"position": 891,
+		"domain": "ticketstream.cz",
+		"count": 5906,
+		"etv": 33399.298484617844
+	},
+	{
+		"position": 892,
+		"domain": "tipmoto.com",
+		"count": 5893,
+		"etv": 75991.75758558884
+	},
+	{
+		"position": 893,
+		"domain": "cyklobazar.cz",
+		"count": 5881,
+		"etv": 27046.94573979266
+	},
+	{
+		"position": 894,
+		"domain": "aiscore.com",
+		"count": 5877,
+		"etv": 22558.55394310318
+	},
+	{
+		"position": 895,
+		"domain": "kayak.com",
+		"count": 5872,
+		"etv": 28292.641725078225
+	},
+	{
+		"position": 896,
+		"domain": "ubuy.cz",
+		"count": 5865,
+		"etv": 10914.464960940182
+	},
+	{
+		"position": 897,
+		"domain": "ultra-last-minute.cz",
+		"count": 5861,
+		"etv": 30805.475454570726
+	},
+	{
+		"position": 898,
+		"domain": "yin.cz",
+		"count": 5861,
+		"etv": 8818.485324019566
+	},
+	{
+		"position": 899,
+		"domain": "insportline.cz",
+		"count": 5853,
+		"etv": 47623.77250971645
+	},
+	{
+		"position": 900,
+		"domain": "vecteezy.com",
+		"count": 5846,
+		"etv": 15258.474848080426
+	},
+	{
+		"position": 901,
+		"domain": "botany.cz",
+		"count": 5846,
+		"etv": 23779.34222591296
+	},
+	{
+		"position": 902,
+		"domain": "radiotimes.com",
+		"count": 5845,
+		"etv": 19107.964383568615
+	},
+	{
+		"position": 903,
+		"domain": "feedo.cz",
+		"count": 5840,
+		"etv": 40059.5674424991
+	},
+	{
+		"position": 904,
+		"domain": "cnews.cz",
+		"count": 5835,
+		"etv": 55611.458545424044
+	},
+	{
+		"position": 905,
+		"domain": "cartop.cz",
+		"count": 5835,
+		"etv": 26198.310949046165
+	},
+	{
+		"position": 906,
+		"domain": "gamesradar.com",
+		"count": 5826,
+		"etv": 8857.041009670123
+	},
+	{
+		"position": 907,
+		"domain": "ceskapoliklinika.cz",
+		"count": 5816,
+		"etv": 3381.4635558035225
+	},
+	{
+		"position": 908,
+		"domain": "asko-nabytek.cz",
+		"count": 5814,
+		"etv": 50558.32226826623
+	},
+	{
+		"position": 909,
+		"domain": "coopclub.cz",
+		"count": 5811,
+		"etv": 38744.06685506366
+	},
+	{
+		"position": 910,
+		"domain": "patria.cz",
+		"count": 5809,
+		"etv": 117784.81453978457
+	},
+	{
+		"position": 911,
+		"domain": "pazitka.cz",
+		"count": 5808,
+		"etv": 16029.1327245906
+	},
+	{
+		"position": 912,
+		"domain": "overenorodici.cz",
+		"count": 5802,
+		"etv": 50531.06925185397
+	},
+	{
+		"position": 913,
+		"domain": "tescoma.cz",
+		"count": 5801,
+		"etv": 96273.94708328135
+	},
+	{
+		"position": 914,
+		"domain": "uciteleucitelum.cz",
+		"count": 5792,
+		"etv": 9847.593605868518
+	},
+	{
+		"position": 915,
+		"domain": "mora.cz",
+		"count": 5792,
+		"etv": 90104.40754023567
+	},
+	{
+		"position": 916,
+		"domain": "pivnidenicek.cz",
+		"count": 5790,
+		"etv": 14331.765907054767
+	},
+	{
+		"position": 917,
+		"domain": "t-mobile.cz",
+		"count": 5789,
+		"etv": 156208.06807885692
+	},
+	{
+		"position": 918,
+		"domain": "info.cz",
+		"count": 5788,
+		"etv": 40239.841142361984
+	},
+	{
+		"position": 919,
+		"domain": "cesky-jazyk.cz",
+		"count": 5777,
+		"etv": 23342.997018631548
+	},
+	{
+		"position": 920,
+		"domain": "dict.cc",
+		"count": 5746,
+		"etv": 11606.802980106324
+	},
+	{
+		"position": 921,
+		"domain": "worldatlas.com",
+		"count": 5737,
+		"etv": 9964.306817177683
+	},
+	{
+		"position": 922,
+		"domain": "tripadvisor.dk",
+		"count": 5725,
+		"etv": 5742.905049633235
+	},
+	{
+		"position": 923,
+		"domain": "g.cz",
+		"count": 5718,
+		"etv": 25497.423792243004
+	},
+	{
+		"position": 924,
+		"domain": "fitness007.cz",
+		"count": 5710,
+		"etv": 66117.11250038259
+	},
+	{
+		"position": 925,
+		"domain": "mtbiker.cz",
+		"count": 5710,
+		"etv": 12166.151686549187
+	},
+	{
+		"position": 926,
+		"domain": "anglickoceskyslovnik.cz",
+		"count": 5704,
+		"etv": 5082.839456282556
+	},
+	{
+		"position": 927,
+		"domain": "mafab.hu",
+		"count": 5702,
+		"etv": 4168.856254383922
+	},
+	{
+		"position": 928,
+		"domain": "alchetron.com",
+		"count": 5670,
+		"etv": 2210.490944378078
+	},
+	{
+		"position": 929,
+		"domain": "tchibo.cz",
+		"count": 5649,
+		"etv": 124418.43860609457
+	},
+	{
+		"position": 930,
+		"domain": "zcsmaragd.cz",
+		"count": 5649,
+		"etv": 25378.971911462024
+	},
+	{
+		"position": 931,
+		"domain": "conbio.cx.ua",
+		"count": 5648,
+		"etv": 4628.80784996599
+	},
+	{
+		"position": 932,
+		"domain": "alltrails.com",
+		"count": 5633,
+		"etv": 10212.80810746923
+	},
+	{
+		"position": 933,
+		"domain": "noviny.sk",
+		"count": 5625,
+		"etv": 6490.12504693307
+	},
+	{
+		"position": 934,
+		"domain": "newstream.cz",
+		"count": 5614,
+		"etv": 11625.377712586895
+	},
+	{
+		"position": 935,
+		"domain": "wikisource.org",
+		"count": 5606,
+		"etv": 22798.39002342336
+	},
+	{
+		"position": 936,
+		"domain": "download.it",
+		"count": 5605,
+		"etv": 13542.996564598754
+	},
+	{
+		"position": 937,
+		"domain": "cybo.com",
+		"count": 5605,
+		"etv": 4325.21309539862
+	},
+	{
+		"position": 938,
+		"domain": "elle.cz",
+		"count": 5604,
+		"etv": 20322.225864680484
+	},
+	{
+		"position": 939,
+		"domain": "autoline.cz",
+		"count": 5599,
+		"etv": 22147.123326789588
+	},
+	{
+		"position": 940,
+		"domain": "refresher.sk",
+		"count": 5596,
+		"etv": 5662.56885916926
+	},
+	{
+		"position": 941,
+		"domain": "epravo.cz",
+		"count": 5595,
+		"etv": 17144.159552143887
+	},
+	{
+		"position": 942,
+		"domain": "moovitapp.com",
+		"count": 5591,
+		"etv": 21113.417079064995
+	},
+	{
+		"position": 943,
+		"domain": "babinet.cz",
+		"count": 5586,
+		"etv": 6990.516881247982
+	},
+	{
+		"position": 944,
+		"domain": "makova-panenka.cz",
+		"count": 5580,
+		"etv": 9270.453135227785
+	},
+	{
+		"position": 945,
+		"domain": "linkos.cz",
+		"count": 5564,
+		"etv": 85729.38337911293
+	},
+	{
+		"position": 946,
+		"domain": "hinative.com",
+		"count": 5559,
+		"etv": 4563.911665039137
+	},
+	{
+		"position": 947,
+		"domain": "infocesko.cz",
+		"count": 5558,
+		"etv": 19127.67470108904
+	},
+	{
+		"position": 948,
+		"domain": "cebia.cz",
+		"count": 5555,
+		"etv": 176092.36813444644
+	},
+	{
+		"position": 949,
+		"domain": "psp.cz",
+		"count": 5555,
+		"etv": 134023.1766217705
+	},
+	{
+		"position": 950,
+		"domain": "zasilkovna.cz",
+		"count": 5547,
+		"etv": 110379.30184401013
+	},
+	{
+		"position": 951,
+		"domain": "knihy.cz",
+		"count": 5543,
+		"etv": 10430.742202095687
+	},
+	{
+		"position": 952,
+		"domain": "answers.com",
+		"count": 5538,
+		"etv": 20714.709178883582
+	},
+	{
+		"position": 953,
+		"domain": "wikimapia.org",
+		"count": 5537,
+		"etv": 9973.16996482946
+	},
+	{
+		"position": 954,
+		"domain": "bscom.cz",
+		"count": 5537,
+		"etv": 6921.10787091963
+	},
+	{
+		"position": 955,
+		"domain": "cuketka.cz",
+		"count": 5537,
+		"etv": 129610.16081234254
+	},
+	{
+		"position": 956,
+		"domain": "metacritic.com",
+		"count": 5532,
+		"etv": 12543.403967078775
+	},
+	{
+		"position": 957,
+		"domain": "joom.com",
+		"count": 5531,
+		"etv": 3686.386863131076
+	},
+	{
+		"position": 958,
+		"domain": "inchcalculator.com",
+		"count": 5528,
+		"etv": 134493.460654594
+	},
+	{
+		"position": 959,
+		"domain": "rapidtables.com",
+		"count": 5521,
+		"etv": 150143.2421175167
+	},
+	{
+		"position": 960,
+		"domain": "sazenicka.cz",
+		"count": 5520,
+		"etv": 4842.353137768805
+	},
+	{
+		"position": 961,
+		"domain": "srecepty.cz",
+		"count": 5519,
+		"etv": 5123.418008403853
+	},
+	{
+		"position": 962,
+		"domain": "altisport.cz",
+		"count": 5508,
+		"etv": 42458.50323385
+	},
+	{
+		"position": 963,
+		"domain": "pestik.cz",
+		"count": 5507,
+		"etv": 42406.60502217896
+	},
+	{
+		"position": 964,
+		"domain": "automodul.cz",
+		"count": 5495,
+		"etv": 23452.935119276866
+	},
+	{
+		"position": 965,
+		"domain": "svet-svitidel.cz",
+		"count": 5494,
+		"etv": 52280.2472998742
+	},
+	{
+		"position": 966,
+		"domain": "beda.cz",
+		"count": 5483,
+		"etv": 242326.55986639857
+	},
+	{
+		"position": 967,
+		"domain": "alik.cz",
+		"count": 5479,
+		"etv": 69496.41699977778
+	},
+	{
+		"position": 968,
+		"domain": "stoklasa.cz",
+		"count": 5473,
+		"etv": 84893.41489565559
+	},
+	{
+		"position": 969,
+		"domain": "explorio.cz",
+		"count": 5471,
+		"etv": 18040.343572003767
+	},
+	{
+		"position": 970,
+		"domain": "pohoda.cz",
+		"count": 5464,
+		"etv": 34139.48971170373
+	},
+	{
+		"position": 971,
+		"domain": "byjus.com",
+		"count": 5457,
+		"etv": 28384.455433998257
+	},
+	{
+		"position": 972,
+		"domain": "lupa.cz",
+		"count": 5455,
+		"etv": 46323.77622969635
+	},
+	{
+		"position": 973,
+		"domain": "autotrip.cz",
+		"count": 5448,
+		"etv": 29175.665332581848
+	},
+	{
+		"position": 974,
+		"domain": "prodeticokoliv.cz",
+		"count": 5448,
+		"etv": 29459.875100515783
+	},
+	{
+		"position": 975,
+		"domain": "westwing.cz",
+		"count": 5447,
+		"etv": 33925.31601684913
+	},
+	{
+		"position": 976,
+		"domain": "jidelniplan.cz",
+		"count": 5446,
+		"etv": 17689.99509281479
+	},
+	{
+		"position": 977,
+		"domain": "iletaky.cz",
+		"count": 5445,
+		"etv": 204592.58120838925
+	},
+	{
+		"position": 978,
+		"domain": "prahain.cz",
+		"count": 5438,
+		"etv": 17520.53475126624
+	},
+	{
+		"position": 979,
+		"domain": "alkohol.cz",
+		"count": 5437,
+		"etv": 140453.64391944185
+	},
+	{
+		"position": 980,
+		"domain": "bloomberg.com",
+		"count": 5432,
+		"etv": 19082.024504158646
+	},
+	{
+		"position": 981,
+		"domain": "shopsy.cz",
+		"count": 5415,
+		"etv": 11433.138527795672
+	},
+	{
+		"position": 982,
+		"domain": "receptypanicuby.cz",
+		"count": 5412,
+		"etv": 62261.585168587044
+	},
+	{
+		"position": 983,
+		"domain": "mediaguru.cz",
+		"count": 5411,
+		"etv": 51294.9476600457
+	},
+	{
+		"position": 984,
+		"domain": "estranky.sk",
+		"count": 5408,
+		"etv": 5547.663517719135
+	},
+	{
+		"position": 985,
+		"domain": "miraheze.org",
+		"count": 5407,
+		"etv": 13210.553573373705
+	},
+	{
+		"position": 986,
+		"domain": "omlazeni.cz",
+		"count": 5400,
+		"etv": 3966.2253374941647
+	},
+	{
+		"position": 987,
+		"domain": "doccheck.com",
+		"count": 5399,
+		"etv": 12732.70660658367
+	},
+	{
+		"position": 988,
+		"domain": "mojalekaren.sk",
+		"count": 5396,
+		"etv": 4497.276990819722
+	},
+	{
+		"position": 989,
+		"domain": "albi.cz",
+		"count": 5381,
+		"etv": 78652.22174666077
+	},
+	{
+		"position": 990,
+		"domain": "bbcgoodfood.com",
+		"count": 5371,
+		"etv": 32762.417440751567
+	},
+	{
+		"position": 991,
+		"domain": "pid.cz",
+		"count": 5370,
+		"etv": 326403.15730933286
+	},
+	{
+		"position": 992,
+		"domain": "ambi.cz",
+		"count": 5363,
+		"etv": 217034.06403776444
+	},
+	{
+		"position": 993,
+		"domain": "arukereso.hu",
+		"count": 5356,
+		"etv": 1339.976260073483
+	},
+	{
+		"position": 994,
+		"domain": "psc.cz",
+		"count": 5354,
+		"etv": 98805.99206313491
+	},
+	{
+		"position": 995,
+		"domain": "symptomy.cz",
+		"count": 5353,
+		"etv": 7941.32861048542
+	},
+	{
+		"position": 996,
+		"domain": "enviweb.cz",
+		"count": 5349,
+		"etv": 9772.98762922734
+	},
+	{
+		"position": 997,
+		"domain": "realitymix.cz",
+		"count": 5346,
+		"etv": 34181.7632657215
+	},
+	{
+		"position": 998,
+		"domain": "epicgames.com",
+		"count": 5338,
+		"etv": 95568.61026763916
+	},
+	{
+		"position": 999,
+		"domain": "seznamskol.eu",
+		"count": 5329,
+		"etv": 5120.801044922322
+	},
+	{
+		"position": 1000,
+		"domain": "ticketlive.cz",
+		"count": 5318,
+		"etv": 46316.5492018573
+	}
+]
